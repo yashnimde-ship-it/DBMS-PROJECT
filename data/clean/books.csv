@@ -1,0 +1,121 @@
+book_id,isbn,title,author_id,genre,publisher,publish_year
+1,9794668631669,The Lost City,10,Science,Meridian House,2023
+2,9780807370285,Last Monsoon,15,Poetry,Summit Academic,1993
+3,9794864390612,The Distant Horizon,29,Science Fiction,Summit Academic,2004
+4,9788341908230,The Little Algorithm,29,Children,Crescent Publications,2025
+5,9785860214583,A Lost Voyage,6,Technology,Blue Pine Publishing,1991
+6,9794148818139,Notes from the Algorithm,33,Poetry,Summit Academic,2007
+7,9787827608213,A Midnight Archive,4,Science Fiction,Crescent Publications,2025
+8,9786385607393,The Endless Mountain,18,General,Orchid & Oak,1997
+9,9796832660758,A Hidden Lantern,34,Poetry,Summit Academic,2022
+10,9784331791431,A Midnight Harbour,3,Children,Orchid & Oak,2002
+11,9792014613383,The Secret Kingdom: A Novel,2,General,Lotus Press,2005
+12,9788347285564,The Burning Lantern,19,Fantasy,,2019
+13,9794914524417,The Golden Garden,2,Science,Crescent Publications,2001
+14,9799677204125,The Midnight City: A Novel,26,Biography,Meridian House,2002
+15,9794419303999,Notes from the Circuit,40,Fantasy,Harbor Lane Press,2025
+16,9790283166326,The Garden of Signal,5,Fiction,Meridian House,2016
+17,9795893059778,The Forgotten Signal,26,Fantasy,Lotus Press,2025
+18,9787360872430,Beyond the Distant Theorem,39,Mystery,Harbor Lane Press,2002
+19,9795062048428,The Distant Monsoon: A Novel,40,General,Riverstone Books,2024
+20,9798364032010,A Paper Circuit,28,Biography,Northwind Books,2013
+21,9786708878530,Beyond the Secret River,17,History,Crescent Publications,1996
+22,9797042476139,A Glass Garden,14,Poetry,Northwind Books,2001
+23,9786354011527,The Lost Archive,33,Mystery,Crescent Publications,1991
+24,9789889042165,Hidden Horizon,9,Fantasy,Northwind Books,1989
+25,9786082445601,The Golden Voyage,13,Children,Summit Academic,2014
+26,9788075678171,A Lost Theorem,1,Mystery,Silverleaf Media,2009
+27,9780442248529,Monsoon Monsoon,33,Fantasy,Blue Pine Publishing,1996
+28,9785278120612,The Broken Century,21,History,Crescent Publications,2021
+29,9796351676827,The Algorithm of Monsoon,25,Technology,Riverstone Books,2014
+30,9797992298362,Notes from the Empire,23,Self-Help,Harbor Lane Press,2014
+31,9792637167157,The Endless River: A Novel,7,Fiction,Blue Pine Publishing,2022
+32,9797510626141,The Kingdom of Circuit,19,Romance,Summit Academic,2000
+33,9785769908545,The Library of Signal,35,Biography,Orchid & Oak,2014
+34,9788051543820,Forgotten Monsoon,16,Fiction,Riverstone Books,
+35,9781564644039,Practical River Design,15,Technology,Lotus Press,1989
+36,9781025490922,A Golden Horizon,17,Mystery,,2017
+37,9787085386717,Notes from the Voyage,5,Mystery,Lotus Press,1985
+38,9789539182760,Understanding the City,8,Science,Northwind Books,2011
+39,9786538453556,Distant Garden,33,Romance,Orchid & Oak,2020
+40,9784262837093,The Paper Library,10,Science Fiction,Lotus Press,2009
+41,9795611410829,A Burning Orchard,5,Fiction,Harbor Lane Press,2021
+42,9799415771889,The Forgotten Mountain,5,Science Fiction,Harbor Lane Press,2014
+43,9787425657989,The Broken City,32,Romance,Orchid & Oak,1991
+44,9795521824884,Building the Paper Letters,34,Technology,Northwind Books,2023
+45,9786450114597,Beyond the Lost Empire,38,Technology,Crescent Publications,1987
+46,9784013761561,Notes from the City,17,Children,Lotus Press,2008
+47,9799996179784,The Distant Archive: A Novel,7,Mystery,,2016
+48,9795263097652,The Life of Karan Pillai,19,Biography,Blue Pine Publishing,2018
+49,9781532771866,The Lost Monsoon,37,Romance,Northwind Books,1986
+50,9786128400199,The Silent Library: A Novel,39,Technology,Northwind Books,2006
+51,9781901879162,The Paper Letters: A Novel,28,History,Orchid & Oak,2024
+52,9788327174512,Building the Silent Signal,36,Technology,Meridian House,2005
+53,9796882811261,Beyond the Lost Theorem,40,Fiction,Summit Academic,2001
+54,9798525802575,A Last Voyage,23,Science,Orchid & Oak,2019
+55,9798820396229,The Harbour of Empire,20,Science,Riverstone Books,2025
+56,9789474781820,Quiet City,36,History,Silverleaf Media,2010
+57,9794975332570,Broken Compass,17,Science Fiction,Riverstone Books,1993
+58,9783349677041,The Lost Algorithm: A Novel,38,Mystery,Northwind Books,2025
+59,9789844278202,Silent Mountain,34,Science Fiction,Blue Pine Publishing,2002
+60,9788640894876,The Iron Empire: A Novel,38,Poetry,Crescent Publications,2001
+61,9793305703042,Beyond the Golden Circuit,39,Fiction,Summit Academic,2015
+62,9794323167779,Last Circuit,16,Biography,Blue Pine Publishing,1990
+63,9791861340695,Beyond the Iron Kingdom,25,Self-Help,Crescent Publications,1999
+64,9787819596108,The Electric Harbour: A Novel,17,Mystery,Lotus Press,1992
+65,9799650565472,The Horizon of Harbour,2,Poetry,Harbor Lane Press,2011
+66,9798939494823,A Glass Theorem,24,Science Fiction,Silverleaf Media,1991
+67,9796351102036,The Golden Harbour: A Novel,29,Technology,Meridian House,1987
+68,9787002238693,Golden Compass,27,Mystery,Riverstone Books,2006
+69,9784385817620,Pip and the Midnight Library,25,Children,Blue Pine Publishing,2017
+70,9789871120987,The Burning Theorem,14,History,Blue Pine Publishing,2011
+71,9783283856427,Beyond the Glass Kingdom,33,Science,Northwind Books,1986
+72,9791642524771,Notes from the Archive,11,Science Fiction,Silverleaf Media,2014
+73,9796135161990,The Physics of Voyages,6,Science,Harbor Lane Press,2012
+74,9784121430496,Notes from the Garden,20,General,Orchid & Oak,2001
+75,9788010005208,Wandering Kingdom,3,Fiction,Orchid & Oak,1988
+76,9797252189904,Pooja Silva: A Memoir,15,Biography,Meridian House,1995
+77,9781009897600,Notes from the Theorem,3,Self-Help,Blue Pine Publishing,2017
+78,9798771099644,Crimson Compass,6,Biography,Silverleaf Media,2010
+79,9794480594982,The Orchard of Empire,20,Mystery,Crescent Publications,2008
+80,9795058077784,The Broken City: A Novel,40,Science Fiction,Silverleaf Media,2007
+81,9781895579901,Understanding the Signal,27,Science,Harbor Lane Press,2023
+82,9793667471474,The Forgotten Theorem,32,Mystery,Blue Pine Publishing,1999
+83,9791327440433,Quiet Horizon,20,Mystery,,2011
+84,9789241968980,The Golden Habit,37,General,Northwind Books,1986
+85,9796450604547,Beyond the Burning Harbour,8,Fantasy,Silverleaf Media,2011
+86,9782977057928,The Last Library,4,Fantasy,Riverstone Books,1995
+87,9787911357164,The Life of Saanvi Tanaka,36,Biography,Orchid & Oak,2013
+88,9793478971330,A Midnight Monsoon,8,Fantasy,Northwind Books,2007
+89,9793343701086,The Physics of Signals,13,Science,Harbor Lane Press,1996
+90,9781634999243,The Electric Kingdom: A Novel,19,History,Lotus Press,1986
+91,9782718615813,Beyond the Paper Kingdom,37,Fantasy,Riverstone Books,2023
+92,9781423733690,The Hidden Empire: A Novel,30,Poetry,Riverstone Books,
+93,9795555974753,Beyond the Hidden Voyage,6,Biography,Lotus Press,2016
+94,9795683068669,A Secret Lantern,23,Self-Help,Harbor Lane Press,2000
+95,9794242764127,Pip and the Electric Empire,23,Children,Orchid & Oak,2004
+96,9787138312946,Secret Archive,21,Mystery,Northwind Books,2008
+97,9785165850981,Notes from the Signal,11,Children,Summit Academic,1986
+98,9795013510066,A Crimson Library,32,Fantasy,Orchid & Oak,1989
+99,9789128084581,A Glass Mountain,25,Fiction,Lotus Press,1985
+100,9782911028595,A History of the Orchard,14,History,Lotus Press,2012
+101,9793984886456,The Golden Lantern: A Novel,30,Science Fiction,Meridian House,1996
+102,9793279264518,The Burning Lantern: A Novel,25,Fantasy,Silverleaf Media,2013
+103,9792643662820,A Glass Kingdom,28,Fantasy,Lotus Press,2024
+104,9795142038172,Understanding the Compass,22,Science,Lotus Press,
+105,9782386378775,The Crimson Horizon: A Novel,27,Mystery,Lotus Press,2003
+106,9790496570965,Monsoon Lantern,31,Mystery,Harbor Lane Press,2012
+107,9787485148106,The Monsoon of Empire,8,Poetry,Meridian House,2000
+108,9791330175681,A Paper Mountain,18,Science Fiction,Lotus Press,2007
+109,9784497660855,The Glass Algorithm,11,Biography,Harbor Lane Press,1991
+110,9783022502158,A Quiet Compass,12,Mystery,Lotus Press,2008
+111,9795219803344,A Quiet Circuit,27,Children,Meridian House,2005
+112,9793256885576,A Last Kingdom,27,Poetry,Harbor Lane Press,1996
+113,9793228088646,Electric Harbour,1,Poetry,Meridian House,1986
+114,9798046587302,The Last Theorem: A Novel,11,Mystery,Silverleaf Media,1994
+115,9784056135756,A Forgotten Harbour,3,Self-Help,Crescent Publications,2022
+116,9784503784957,Notes from the Orchard,35,Science,Summit Academic,1997
+117,9787967268353,Beyond the Electric River,3,Self-Help,Summit Academic,1990
+118,9799276709403,A Hidden City,16,Self-Help,Summit Academic,2006
+119,9796810670908,An Electric Compass,13,Romance,Blue Pine Publishing,2015
+120,9790415178012,Notes from the Monsoon,9,Fiction,Meridian House,2025

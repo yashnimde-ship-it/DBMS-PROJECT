@@ -137,3 +137,12 @@ def test_settled_fine_is_locked(lib):
     db.execute("UPDATE fines SET status = 'paid' WHERE loan_id = %s", (loan_id,))
     assert db.scalar("SELECT paid_date = CURDATE() FROM fines WHERE loan_id = %s", (loan_id,)) == 1
     expect_error(db.execute, "UPDATE fines SET amount = 1 WHERE loan_id = %s", (loan_id,), match="already settled")
+
+
+def test_zero_fees_mean_no_fine_and_return_still_works(lib):
+    db = lib["db"]
+    db.execute("UPDATE library_settings SET setting_value = 0 WHERE setting_key IN ('fine_per_day', 'damage_fee')")
+    loan_id = loan(db, lib["copy_a1"], lib["m1"], days_ago=20)   # late and damaged
+    give_back(db, loan_id, "damaged")
+    assert db.scalar("SELECT status FROM loans WHERE loan_id = %s", (loan_id,)) == "returned"
+    assert db.scalar("SELECT COUNT(*) FROM fines") == 0

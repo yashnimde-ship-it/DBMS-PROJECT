@@ -154,7 +154,7 @@ python scripts/build_sample_sql.py    # sql/05_sample_data.sql
 | File | Contents |
 |---|---|
 | [`00_create_database.sql`](sql/00_create_database.sql) | create `library_db` |
-| [`01_schema.sql`](sql/01_schema.sql) | 9 tables, 40 constraints, indexes, default settings |
+| [`01_schema.sql`](sql/01_schema.sql) | 9 tables, 41 constraints, indexes, default settings |
 | [`02_functions_procedures.sql`](sql/02_functions_procedures.sql) | 4 functions, 10 procedures (transactions, CTEs) |
 | [`03_triggers.sql`](sql/03_triggers.sql) | 14 triggers: availability, lending rules, fines, audit |
 | [`04_views.sql`](sql/04_views.sql) | 10 reporting views (window functions) |
@@ -189,7 +189,7 @@ CALL sp_recommend_books(4, 5);
 | Suite | Command | Result |
 |---|---|---|
 | SQL self-test (Workbench) | run `sql/07_test_cases.sql` | **41 / 41 pass** |
-| Python + MySQL integration | `pytest` | **65 / 65 pass** |
+| Python + MySQL integration | `pytest` | **69 / 69 pass** |
 | UI smoke test (all 14 pages, 3 roles) | `python scripts/capture_screenshots.py --check-only` | no exceptions |
 
 The tests cover:

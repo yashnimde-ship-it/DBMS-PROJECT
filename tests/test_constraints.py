@@ -85,3 +85,9 @@ def test_not_null_title(lib):
 def test_copies_counter_check_cannot_be_broken_by_hand(lib):
     expect_error(lib["db"].execute, "UPDATE books SET available_copies = 99 WHERE book_id = %s",
                  (lib["book_a"],), match="chk_books_copies")
+
+
+def test_loan_period_must_be_at_least_one_day(lib):
+    expect_error(lib["db"].execute,
+                 "UPDATE library_settings SET setting_value = 0 WHERE setting_key = 'loan_period_days'",
+                 match="at least 1 day")

@@ -92,7 +92,8 @@ def add_book(db: Database, isbn: str, title: str, author_id: int, genre: str, pu
 
 
 def add_copies(db: Database, book_id: int, count: int, shelf: str | None = None) -> None:
-    existing = db.scalar("SELECT COUNT(*) FROM book_copies WHERE book_id = %s", (book_id,)) or 0
+    existing = int(db.scalar("SELECT COALESCE(MAX(CAST(SUBSTRING_INDEX(barcode, '-', -1) AS UNSIGNED)), 0) "
+                             "FROM book_copies WHERE book_id = %s", (book_id,)))
     for k in range(existing + 1, existing + count + 1):
         db.execute("INSERT INTO book_copies (book_id, barcode, shelf_location) VALUES (%s, %s, %s)",
                    (book_id, f"LIB-{book_id:04d}-{k:02d}", shelf or None))

@@ -187,6 +187,8 @@ BEGIN
         SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Only active loans can be renewed.';
     ELSEIF v_due < CURDATE() THEN
         SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Overdue loans cannot be renewed. Please return the book.';
+    ELSEIF (SELECT status FROM members WHERE member_id = v_member) <> 'active' THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Renewal blocked: this account is not active.';
     ELSEIF v_renewals >= fn_setting('max_renewals') THEN
         SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Renewal limit reached for this loan.';
     ELSEIF fn_member_unpaid_fines(v_member) >= fn_setting('fine_block_threshold') THEN

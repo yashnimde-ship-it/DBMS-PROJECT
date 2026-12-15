@@ -107,3 +107,20 @@ def test_recommendations_follow_history(lib):
     assert recs.iloc[0]["title"] == "Mystery Two"                   # same genre + author ranks first
     cold = svc.recommendations(db, lib["m2"], 5)                    # no history -> still get suggestions
     assert len(cold) > 0 and set(cold["reason"]) == {"Popular in the library"}
+
+
+def test_suspended_member_cannot_renew(lib):
+    db = lib["db"]
+    loan_id = loan(db, lib["copy_a1"], lib["m1"])
+    db.execute("UPDATE members SET status = 'suspended' WHERE member_id = %s", (lib["m1"],))
+    expect_error(svc.renew_loan, db, loan_id, match="not active")
+
+
+def test_add_copies_after_delete_gets_new_barcode(lib):
+    db = lib["db"]
+    db.execute("DELETE FROM book_copies WHERE copy_id = %s", (lib["copy_a1"],))   # leaves TA-0002 only
+    svc.add_copies(db, lib["book_a"], 1)
+    svc.add_copies(db, lib["book_a"], 1)
+    barcodes = [r["barcode"] for r in db.query("SELECT barcode FROM book_copies WHERE book_id = %s ORDER BY copy_id",
+                                               (lib["book_a"],))]
+    assert barcodes == ["TA-0002", f"LIB-{lib['book_a']:04d}-03", f"LIB-{lib['book_a']:04d}-04"]

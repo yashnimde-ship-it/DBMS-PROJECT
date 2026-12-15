@@ -20,9 +20,8 @@ def settings_page() -> None:
                 f"{row.description}  (`{row.setting_key}`)", min_value=0.0,
                 value=float(row.setting_value), step=1.0)
         if st.form_submit_button("Save rules", type="primary"):
-            for key, value in values.items():
-                try_action(svc.update_setting, db(), key, value)
-            st.success("Rules saved.")
+            if all(try_action(svc.update_setting, db(), key, value) for key, value in values.items()):
+                st.success("Rules saved.")
 
 
 def users_and_roles() -> None:

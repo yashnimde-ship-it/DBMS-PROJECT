@@ -13,7 +13,8 @@ CREATE TABLE library_settings (
     setting_value  DECIMAL(10,2) NOT NULL,
     description    VARCHAR(255)  NOT NULL,
     CONSTRAINT pk_library_settings PRIMARY KEY (setting_key),
-    CONSTRAINT chk_setting_non_negative CHECK (setting_value >= 0)
+    CONSTRAINT chk_setting_non_negative CHECK (setting_value >= 0),
+    CONSTRAINT chk_setting_loan_period CHECK (setting_key <> 'loan_period_days' OR setting_value >= 1)
 ) ENGINE = InnoDB;
 
 -- ---------------------------------------------------------------------

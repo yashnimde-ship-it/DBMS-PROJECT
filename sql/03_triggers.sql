@@ -210,17 +210,18 @@ BEGIN
      WHERE copy_id = v_copy_id;
 
     -- 3. fines
-    IF NEW.return_date > v_due_date THEN
+    -- fees set to 0 by an admin mean "no fine" (amount must stay > 0)
+    IF NEW.return_date > v_due_date AND fn_overdue_fine(v_due_date, NEW.return_date) > 0 THEN
         INSERT INTO fines (loan_id, member_id, fine_type, days_overdue, amount, issued_date)
         VALUES (NEW.loan_id, v_member_id, 'overdue',
                 DATEDIFF(NEW.return_date, v_due_date),
                 fn_overdue_fine(v_due_date, NEW.return_date),
                 NEW.return_date);
     END IF;
-    IF NEW.condition_on_return = 'damaged' THEN
+    IF NEW.condition_on_return = 'damaged' AND fn_setting('damage_fee') > 0 THEN
         INSERT INTO fines (loan_id, member_id, fine_type, amount, issued_date)
         VALUES (NEW.loan_id, v_member_id, 'damage', fn_setting('damage_fee'), NEW.return_date);
-    ELSEIF NEW.condition_on_return = 'lost' THEN
+    ELSEIF NEW.condition_on_return = 'lost' AND fn_setting('lost_book_fee') > 0 THEN
         INSERT INTO fines (loan_id, member_id, fine_type, amount, issued_date)
         VALUES (NEW.loan_id, v_member_id, 'lost', fn_setting('lost_book_fee'), NEW.return_date);
     END IF;

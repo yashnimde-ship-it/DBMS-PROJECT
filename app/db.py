@@ -41,6 +41,7 @@ def friendly_message(err: mysql.connector.Error) -> str:
             "chk_books_publish_year": "Publish year looks wrong.",
             "chk_copies_barcode": "Barcode may only use A-Z, 0-9 and '-', 4-20 characters.",
             "chk_members_max_loans": "Max loans must be between 1 and 10.",
+            "chk_setting_loan_period": "The loan period must be at least 1 day.",
         }
         return hints.get(name, f"Invalid value (constraint {name}).")
     if err.errno == errorcode.ER_ROW_IS_REFERENCED_2:

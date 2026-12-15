@@ -23,9 +23,7 @@ def get_database() -> Database:
     cfg = default_config()
     try:  # optional .streamlit/secrets.toml  [mysql] host=... user=...
         cfg.update({k: v for k, v in st.secrets["mysql"].items()})
-    except (KeyError, FileNotFoundError, AttributeError):
-        pass
-    except Exception:  # noqa: BLE001 - no secrets file at all
+    except Exception:  # noqa: BLE001 - no secrets file or no [mysql] section: use env vars
         pass
     return Database(cfg)
 

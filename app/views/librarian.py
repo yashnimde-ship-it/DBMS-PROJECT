@@ -120,7 +120,7 @@ def overdue_and_reminders() -> None:
         if st.button("Mark these reminders as sent today", type="primary"):
             n = try_action(svc.mark_reminders_sent, db(), days)
             if n is not None:
-                st.session_state["flash"] = f"{0 if n is True else n} loan(s) stamped with today's reminder date."
+                st.session_state["flash"] = f"{n} loan(s) stamped with today's reminder date."
                 st.rerun()
 
 

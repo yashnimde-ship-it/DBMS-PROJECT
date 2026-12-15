@@ -62,7 +62,7 @@ Database `library_db`, MySQL 8.0.16+ (InnoDB, `utf8mb4`). The full DDL is in
 | status | ENUM | active / suspended / expired |
 | max_loans | TINYINT | DEFAULT 3, CHECK 1–10 |
 | membership_date | DATE | DEFAULT (CURRENT_DATE) |
-| password_salt, password_hash | CHAR(16), CHAR(64) | SHA-256(salt + password); no plain-text passwords |
+| password_salt, password_hash | CHAR(16), CHAR(64) | SHA-256(salt + password); no plain-text passwords. Limitation: SHA-256 is a fast hash, so a stolen database can be brute-forced quickly. MySQL has no bcrypt/argon2; a real deployment should hash in Python with bcrypt instead. Acceptable for this lab project. |
 
 ### loans
 | Column | Type | Constraints |

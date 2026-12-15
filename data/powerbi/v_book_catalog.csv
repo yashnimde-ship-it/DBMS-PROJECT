@@ -1,0 +1,121 @@
+book_id,isbn,title,author,author_id,genre,publisher,publish_year,total_copies,available_copies,availability,times_borrowed
+33,9785769908545,The Library of Signal,Aisha Reddy,35,Biography,Orchid & Oak,2014.0,1,1,Available,5
+116,9784503784957,Notes from the Orchard,Aisha Reddy,35,Science,Summit Academic,1997.0,2,1,Available,7
+72,9791642524771,Notes from the Archive,Amara Dubois,11,Science Fiction,Silverleaf Media,2014.0,2,2,Available,7
+97,9785165850981,Notes from the Signal,Amara Dubois,11,Children,Summit Academic,1986.0,1,0,All on loan,8
+109,9784497660855,The Glass Algorithm,Amara Dubois,11,Biography,Harbor Lane Press,1991.0,2,0,All on loan,9
+114,9798046587302,The Last Theorem: A Novel,Amara Dubois,11,Mystery,Silverleaf Media,1994.0,4,4,Available,3
+8,9786385607393,The Endless Mountain,Amara Kim,18,General,Orchid & Oak,1997.0,2,0,All on loan,10
+108,9791330175681,A Paper Mountain,Amara Kim,18,Science Fiction,Lotus Press,2007.0,3,1,Available,10
+14,9799677204125,The Midnight City: A Novel,Amara Mendes,26,Biography,Meridian House,2002.0,1,0,All on loan,7
+17,9795893059778,The Forgotten Signal,Amara Mendes,26,Fantasy,Lotus Press,2025.0,1,1,Available,4
+38,9789539182760,Understanding the City,Arjun Das,8,Science,Northwind Books,2011.0,2,1,Available,7
+85,9796450604547,Beyond the Burning Harbour,Arjun Das,8,Fantasy,Silverleaf Media,2011.0,2,1,Available,7
+88,9793478971330,A Midnight Monsoon,Arjun Das,8,Fantasy,Northwind Books,2007.0,3,3,Available,13
+107,9787485148106,The Monsoon of Empire,Arjun Das,8,Poetry,Meridian House,2000.0,2,2,Available,3
+26,9788075678171,A Lost Theorem,Chloe Banerjee,1,Mystery,Silverleaf Media,2009.0,2,2,Available,3
+113,9793228088646,Electric Harbour,Chloe Banerjee,1,Poetry,Meridian House,1986.0,1,1,Available,5
+15,9794419303999,Notes from the Circuit,Chloe Verma,40,Fantasy,Harbor Lane Press,2025.0,1,1,Available,7
+19,9795062048428,The Distant Monsoon: A Novel,Chloe Verma,40,General,Riverstone Books,2024.0,1,1,Available,4
+53,9796882811261,Beyond the Lost Theorem,Chloe Verma,40,Fiction,Summit Academic,2001.0,3,3,Available,2
+80,9795058077784,The Broken City: A Novel,Chloe Verma,40,Science Fiction,Silverleaf Media,2007.0,2,1,Available,7
+18,9787360872430,Beyond the Distant Theorem,Daniel Tanaka,39,Mystery,Harbor Lane Press,2002.0,2,2,Available,3
+50,9786128400199,The Silent Library: A Novel,Daniel Tanaka,39,Technology,Northwind Books,2006.0,2,2,Available,2
+61,9793305703042,Beyond the Golden Circuit,Daniel Tanaka,39,Fiction,Summit Academic,2015.0,2,2,Available,6
+66,9798939494823,A Glass Theorem,Dev Mehta,24,Science Fiction,Silverleaf Media,1991.0,2,2,Available,5
+68,9787002238693,Golden Compass,Elena Mendes,27,Mystery,Riverstone Books,2006.0,1,0,All on loan,7
+81,9781895579901,Understanding the Signal,Elena Mendes,27,Science,Harbor Lane Press,2023.0,2,2,Available,2
+105,9782386378775,The Crimson Horizon: A Novel,Elena Mendes,27,Mystery,Lotus Press,2003.0,2,1,Available,7
+111,9795219803344,A Quiet Circuit,Elena Mendes,27,Children,Meridian House,2005.0,1,0,All on loan,9
+112,9793256885576,A Last Kingdom,Elena Mendes,27,Poetry,Harbor Lane Press,1996.0,2,1,Available,5
+11,9792014613383,The Secret Kingdom: A Novel,Hana Banerjee,2,General,Lotus Press,2005.0,1,0,All on loan,9
+13,9794914524417,The Golden Garden,Hana Banerjee,2,Science,Crescent Publications,2001.0,2,0,All on loan,7
+65,9799650565472,The Horizon of Harbour,Hana Banerjee,2,Poetry,Harbor Lane Press,2011.0,2,1,Available,2
+12,9788347285564,The Burning Lantern,Hana Kim,19,Fantasy,,2019.0,2,2,Available,6
+32,9797510626141,The Kingdom of Circuit,Hana Kim,19,Romance,Summit Academic,2000.0,2,2,Available,6
+48,9795263097652,The Life of Karan Pillai,Hana Kim,19,Biography,Blue Pine Publishing,2018.0,2,1,Available,5
+90,9781634999243,The Electric Kingdom: A Novel,Hana Kim,19,History,Lotus Press,1986.0,2,2,Available,5
+10,9784331791431,A Midnight Harbour,Ishita Banerjee,3,Children,Orchid & Oak,2002.0,1,0,All on loan,10
+75,9788010005208,Wandering Kingdom,Ishita Banerjee,3,Fiction,Orchid & Oak,1988.0,3,3,Available,1
+77,9781009897600,Notes from the Theorem,Ishita Banerjee,3,Self-Help,Blue Pine Publishing,2017.0,2,1,Available,5
+115,9784056135756,A Forgotten Harbour,Ishita Banerjee,3,Self-Help,Crescent Publications,2022.0,1,1,Available,6
+117,9787967268353,Beyond the Electric River,Ishita Banerjee,3,Self-Help,Summit Academic,1990.0,1,0,All on loan,7
+43,9787425657989,The Broken City,Ishita Okafor,32,Romance,Orchid & Oak,1991.0,1,0,All on loan,9
+82,9793667471474,The Forgotten Theorem,Ishita Okafor,32,Mystery,Blue Pine Publishing,1999.0,1,0,All on loan,4
+98,9795013510066,A Crimson Library,Ishita Okafor,32,Fantasy,Orchid & Oak,1989.0,2,2,Available,6
+31,9792637167157,The Endless River: A Novel,Kabir Bose,7,Fiction,Blue Pine Publishing,2022.0,2,1,Available,7
+47,9799996179784,The Distant Archive: A Novel,Kabir Bose,7,Mystery,,2016.0,4,0,All on loan,20
+49,9781532771866,The Lost Monsoon,Kabir Silva,37,Romance,Northwind Books,1986.0,2,1,Available,7
+84,9789241968980,The Golden Habit,Kabir Silva,37,General,Northwind Books,1986.0,3,2,Available,12
+91,9782718615813,Beyond the Paper Kingdom,Kabir Silva,37,Fantasy,Riverstone Books,2023.0,3,2,Available,5
+2,9780807370285,Last Monsoon,Karan Haddad,15,Poetry,Summit Academic,1993.0,2,1,Available,14
+35,9781564644039,Practical River Design,Karan Haddad,15,Technology,Lotus Press,1989.0,2,1,Available,0
+76,9797252189904,Pooja Silva: A Memoir,Karan Haddad,15,Biography,Meridian House,1995.0,1,1,Available,2
+20,9798364032010,A Paper Circuit,Karan Mishra,28,Biography,Northwind Books,2013.0,2,2,Available,7
+51,9781901879162,The Paper Letters: A Novel,Karan Mishra,28,History,Orchid & Oak,2024.0,2,1,Available,14
+103,9792643662820,A Glass Kingdom,Karan Mishra,28,Fantasy,Lotus Press,2024.0,2,1,Available,15
+6,9794148818139,Notes from the Algorithm,Kavya Okafor,33,Poetry,Summit Academic,2007.0,2,2,Available,6
+23,9786354011527,The Lost Archive,Kavya Okafor,33,Mystery,Crescent Publications,1991.0,1,0,All on loan,4
+27,9780442248529,Monsoon Monsoon,Kavya Okafor,33,Fantasy,Blue Pine Publishing,1996.0,2,1,Available,7
+39,9786538453556,Distant Garden,Kavya Okafor,33,Romance,Orchid & Oak,2020.0,1,0,All on loan,3
+71,9783283856427,Beyond the Glass Kingdom,Kavya Okafor,33,Science,Northwind Books,1986.0,1,0,All on loan,10
+7,9787827608213,A Midnight Archive,Liam Banerjee,4,Science Fiction,Crescent Publications,2025.0,2,1,Available,8
+86,9782977057928,The Last Library,Liam Banerjee,4,Fantasy,Riverstone Books,1995.0,4,3,Available,1
+22,9797042476139,A Glass Garden,Liam Gupta,14,Poetry,Northwind Books,2001.0,3,2,Available,6
+70,9789871120987,The Burning Theorem,Liam Gupta,14,History,Blue Pine Publishing,2011.0,3,3,Available,6
+100,9782911028595,A History of the Orchard,Liam Gupta,14,History,Lotus Press,2012.0,2,1,Available,11
+34,9788051543820,Forgotten Monsoon,Mateo Joshi,16,Fiction,Riverstone Books,,2,2,Available,3
+62,9794323167779,Last Circuit,Mateo Joshi,16,Biography,Blue Pine Publishing,1990.0,1,0,All on loan,10
+118,9799276709403,A Hidden City,Mateo Joshi,16,Self-Help,Summit Academic,2006.0,1,1,Available,3
+104,9795142038172,Understanding the Compass,Maya Larsen,22,Science,Lotus Press,,2,2,Available,5
+3,9794864390612,The Distant Horizon,Meera Mishra,29,Science Fiction,Summit Academic,2004.0,1,0,All on loan,10
+4,9788341908230,The Little Algorithm,Meera Mishra,29,Children,Crescent Publications,2025.0,2,2,Available,7
+67,9796351102036,The Golden Harbour: A Novel,Meera Mishra,29,Technology,Meridian House,1987.0,2,2,Available,4
+25,9786082445601,The Golden Voyage,Nikhil Fernandes,13,Children,Summit Academic,2014.0,2,2,Available,3
+89,9793343701086,The Physics of Signals,Nikhil Fernandes,13,Science,Harbor Lane Press,1996.0,1,0,All on loan,4
+119,9796810670908,An Electric Compass,Nikhil Fernandes,13,Romance,Blue Pine Publishing,2015.0,4,3,Available,10
+9,9796832660758,A Hidden Lantern,Nikhil Pillai,34,Poetry,Summit Academic,2022.0,2,2,Available,11
+44,9795521824884,Building the Paper Letters,Nikhil Pillai,34,Technology,Northwind Books,2023.0,4,3,Available,2
+59,9789844278202,Silent Mountain,Nikhil Pillai,34,Science Fiction,Blue Pine Publishing,2002.0,4,3,Available,18
+110,9783022502158,A Quiet Compass,Nora Dubois,12,Mystery,Lotus Press,2008.0,1,1,Available,1
+55,9798820396229,The Harbour of Empire,Nora Kim,20,Science,Riverstone Books,2025.0,2,2,Available,6
+74,9784121430496,Notes from the Garden,Nora Kim,20,General,Orchid & Oak,2001.0,2,0,All on loan,6
+79,9794480594982,The Orchard of Empire,Nora Kim,20,Mystery,Crescent Publications,2008.0,2,2,Available,8
+83,9791327440433,Quiet Horizon,Nora Kim,20,Mystery,,2011.0,1,1,Available,1
+16,9790283166326,The Garden of Signal,Pooja Banerjee,5,Fiction,Meridian House,2016.0,2,2,Available,4
+37,9787085386717,Notes from the Voyage,Pooja Banerjee,5,Mystery,Lotus Press,1985.0,1,1,Available,6
+41,9795611410829,A Burning Orchard,Pooja Banerjee,5,Fiction,Harbor Lane Press,2021.0,1,0,All on loan,4
+42,9799415771889,The Forgotten Mountain,Pooja Banerjee,5,Science Fiction,Harbor Lane Press,2014.0,2,2,Available,11
+106,9790496570965,Monsoon Lantern,Priya Novak,31,Mystery,Harbor Lane Press,2012.0,2,2,Available,9
+5,9785860214583,A Lost Voyage,Rahul Banerjee,6,Technology,Blue Pine Publishing,1991.0,1,1,Available,3
+73,9796135161990,The Physics of Voyages,Rahul Banerjee,6,Science,Harbor Lane Press,2012.0,1,1,Available,5
+78,9798771099644,Crimson Compass,Rahul Banerjee,6,Biography,Silverleaf Media,2010.0,3,2,Available,15
+93,9795555974753,Beyond the Hidden Voyage,Rahul Banerjee,6,Biography,Lotus Press,2016.0,1,1,Available,4
+52,9788327174512,Building the Silent Signal,Rahul Rossi,36,Technology,Meridian House,2005.0,2,2,Available,3
+56,9789474781820,Quiet City,Rahul Rossi,36,History,Silverleaf Media,2010.0,4,4,Available,5
+87,9787911357164,The Life of Saanvi Tanaka,Rahul Rossi,36,Biography,Orchid & Oak,2013.0,2,0,All on loan,13
+29,9796351676827,The Algorithm of Monsoon,Ravi Mehta,25,Technology,Riverstone Books,2014.0,2,1,Available,7
+63,9791861340695,Beyond the Iron Kingdom,Ravi Mehta,25,Self-Help,Crescent Publications,1999.0,1,0,All on loan,7
+69,9784385817620,Pip and the Midnight Library,Ravi Mehta,25,Children,Blue Pine Publishing,2017.0,2,2,Available,6
+99,9789128084581,A Glass Mountain,Ravi Mehta,25,Fiction,Lotus Press,1985.0,3,2,Available,7
+102,9793279264518,The Burning Lantern: A Novel,Ravi Mehta,25,Fantasy,Silverleaf Media,2013.0,3,2,Available,5
+30,9797992298362,Notes from the Empire,Samir Larsen,23,Self-Help,Harbor Lane Press,2014.0,3,1,Available,4
+54,9798525802575,A Last Voyage,Samir Larsen,23,Science,Orchid & Oak,2019.0,1,0,All on loan,8
+94,9795683068669,A Secret Lantern,Samir Larsen,23,Self-Help,Harbor Lane Press,2000.0,1,1,Available,5
+95,9794242764127,Pip and the Electric Empire,Samir Larsen,23,Children,Orchid & Oak,2004.0,2,1,Available,7
+24,9789889042165,Hidden Horizon,Siddharth Desai,9,Fantasy,Northwind Books,1989.0,1,1,Available,5
+120,9790415178012,Notes from the Monsoon,Siddharth Desai,9,Fiction,Meridian House,2025.0,4,0,All on loan,8
+28,9785278120612,The Broken Century,Siddharth Kulkarni,21,History,Crescent Publications,2021.0,2,1,Available,4
+96,9787138312946,Secret Archive,Siddharth Kulkarni,21,Mystery,Northwind Books,2008.0,1,1,Available,3
+92,9781423733690,The Hidden Empire: A Novel,Sofia Mueller,30,Poetry,Riverstone Books,,3,3,Available,8
+101,9793984886456,The Golden Lantern: A Novel,Sofia Mueller,30,Science Fiction,Meridian House,1996.0,2,2,Available,3
+21,9786708878530,Beyond the Secret River,Vihaan Joshi,17,History,Crescent Publications,1996.0,3,0,All on loan,10
+36,9781025490922,A Golden Horizon,Vihaan Joshi,17,Mystery,,2017.0,2,2,Available,1
+46,9784013761561,Notes from the City,Vihaan Joshi,17,Children,Lotus Press,2008.0,3,3,Available,8
+57,9794975332570,Broken Compass,Vihaan Joshi,17,Science Fiction,Riverstone Books,1993.0,2,2,Available,3
+64,9787819596108,The Electric Harbour: A Novel,Vihaan Joshi,17,Mystery,Lotus Press,1992.0,1,1,Available,4
+1,9794668631669,The Lost City,Zara Desai,10,Science,Meridian House,2023.0,2,0,All on loan,13
+40,9784262837093,The Paper Library,Zara Desai,10,Science Fiction,Lotus Press,2009.0,3,3,Available,8
+45,9786450114597,Beyond the Lost Empire,Zara Silva,38,Technology,Crescent Publications,1987.0,3,3,Available,3
+58,9783349677041,The Lost Algorithm: A Novel,Zara Silva,38,Mystery,Northwind Books,2025.0,2,2,Available,2
+60,9788640894876,The Iron Empire: A Novel,Zara Silva,38,Poetry,Crescent Publications,2001.0,2,2,Available,6

@@ -98,3 +98,10 @@ def test_sql_self_test_suite_passes(sample_db):
     failed = [row for row in detail if row[-1] != "PASS"]
     assert not failed, failed
     assert int(summary[0][1]) == 0 and int(summary[0][2]) >= 40
+
+
+def test_powerbi_export(sample_db, tmp_path):
+    from export_powerbi_csv import VIEWS, export
+    counts = export(sample_db, tmp_path)
+    assert set(counts) == set(VIEWS) and all(counts.values())
+    assert "password_hash" not in (tmp_path / "v_member_summary.csv").read_text()

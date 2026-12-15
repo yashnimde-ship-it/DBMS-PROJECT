@@ -1,0 +1,120 @@
+book_id,title,author,genre,times_borrowed,unique_readers,last_borrowed,popularity_rank
+47,The Distant Archive: A Novel,Kabir Bose,Mystery,20,17,2026-12-14,1
+59,Silent Mountain,Nikhil Pillai,Science Fiction,18,13,2026-12-07,2
+78,Crimson Compass,Rahul Banerjee,Biography,15,7,2026-12-03,3
+103,A Glass Kingdom,Karan Mishra,Fantasy,15,10,2026-11-15,3
+2,Last Monsoon,Karan Haddad,Poetry,14,9,2026-12-04,4
+51,The Paper Letters: A Novel,Karan Mishra,History,14,7,2026-12-12,4
+1,The Lost City,Zara Desai,Science,13,10,2026-12-06,5
+87,The Life of Saanvi Tanaka,Rahul Rossi,Biography,13,8,2026-12-12,5
+88,A Midnight Monsoon,Arjun Das,Fantasy,13,11,2026-12-01,5
+84,The Golden Habit,Kabir Silva,General,12,6,2026-12-12,6
+9,A Hidden Lantern,Nikhil Pillai,Poetry,11,9,2026-11-29,7
+42,The Forgotten Mountain,Pooja Banerjee,Science Fiction,11,11,2026-12-01,7
+100,A History of the Orchard,Liam Gupta,History,11,5,2026-11-13,7
+3,The Distant Horizon,Meera Mishra,Science Fiction,10,10,2026-12-15,8
+8,The Endless Mountain,Amara Kim,General,10,5,2026-12-09,8
+10,A Midnight Harbour,Ishita Banerjee,Children,10,7,2026-12-07,8
+21,Beyond the Secret River,Vihaan Joshi,History,10,6,2026-12-14,8
+62,Last Circuit,Mateo Joshi,Biography,10,8,2026-11-28,8
+71,Beyond the Glass Kingdom,Kavya Okafor,Science,10,6,2026-12-07,8
+108,A Paper Mountain,Amara Kim,Science Fiction,10,8,2026-12-15,8
+119,An Electric Compass,Nikhil Fernandes,Romance,10,6,2026-12-11,8
+11,The Secret Kingdom: A Novel,Hana Banerjee,General,9,6,2026-12-10,9
+43,The Broken City,Ishita Okafor,Romance,9,6,2026-11-28,9
+106,Monsoon Lantern,Priya Novak,Mystery,9,9,2026-11-22,9
+109,The Glass Algorithm,Amara Dubois,Biography,9,7,2026-12-06,9
+111,A Quiet Circuit,Elena Mendes,Children,9,7,2026-12-11,9
+7,A Midnight Archive,Liam Banerjee,Science Fiction,8,8,2026-11-28,10
+40,The Paper Library,Zara Desai,Science Fiction,8,8,2026-11-10,10
+46,Notes from the City,Vihaan Joshi,Children,8,5,2026-12-02,10
+54,A Last Voyage,Samir Larsen,Science,8,4,2026-12-13,10
+79,The Orchard of Empire,Nora Kim,Mystery,8,7,2026-12-03,10
+92,The Hidden Empire: A Novel,Sofia Mueller,Poetry,8,4,2026-11-06,10
+97,Notes from the Signal,Amara Dubois,Children,8,6,2026-12-15,10
+120,Notes from the Monsoon,Siddharth Desai,Fiction,8,7,2026-12-11,10
+4,The Little Algorithm,Meera Mishra,Children,7,3,2026-11-14,11
+13,The Golden Garden,Hana Banerjee,Science,7,5,2026-12-13,11
+14,The Midnight City: A Novel,Amara Mendes,Biography,7,6,2026-11-16,11
+15,Notes from the Circuit,Chloe Verma,Fantasy,7,6,2026-12-07,11
+20,A Paper Circuit,Karan Mishra,Biography,7,6,2026-11-24,11
+27,Monsoon Monsoon,Kavya Okafor,Fantasy,7,6,2026-12-09,11
+29,The Algorithm of Monsoon,Ravi Mehta,Technology,7,4,2026-11-15,11
+31,The Endless River: A Novel,Kabir Bose,Fiction,7,5,2026-12-14,11
+38,Understanding the City,Arjun Das,Science,7,5,2026-11-29,11
+49,The Lost Monsoon,Kabir Silva,Romance,7,3,2026-12-01,11
+63,Beyond the Iron Kingdom,Ravi Mehta,Self-Help,7,4,2026-12-03,11
+68,Golden Compass,Elena Mendes,Mystery,7,7,2026-12-10,11
+72,Notes from the Archive,Amara Dubois,Science Fiction,7,5,2026-11-27,11
+80,The Broken City: A Novel,Chloe Verma,Science Fiction,7,6,2026-12-05,11
+85,Beyond the Burning Harbour,Arjun Das,Fantasy,7,6,2026-11-23,11
+95,Pip and the Electric Empire,Samir Larsen,Children,7,6,2026-11-01,11
+99,A Glass Mountain,Ravi Mehta,Fiction,7,6,2026-12-11,11
+105,The Crimson Horizon: A Novel,Elena Mendes,Mystery,7,7,2026-12-03,11
+116,Notes from the Orchard,Aisha Reddy,Science,7,6,2026-12-13,11
+117,Beyond the Electric River,Ishita Banerjee,Self-Help,7,6,2026-11-08,11
+6,Notes from the Algorithm,Kavya Okafor,Poetry,6,4,2026-11-18,12
+12,The Burning Lantern,Hana Kim,Fantasy,6,5,2026-11-28,12
+22,A Glass Garden,Liam Gupta,Poetry,6,4,2026-12-13,12
+32,The Kingdom of Circuit,Hana Kim,Romance,6,6,2026-10-21,12
+37,Notes from the Voyage,Pooja Banerjee,Mystery,6,4,2026-11-13,12
+55,The Harbour of Empire,Nora Kim,Science,6,4,2026-11-27,12
+60,The Iron Empire: A Novel,Zara Silva,Poetry,6,6,2026-11-09,12
+61,Beyond the Golden Circuit,Daniel Tanaka,Fiction,6,3,2026-10-21,12
+69,Pip and the Midnight Library,Ravi Mehta,Children,6,5,2026-09-22,12
+70,The Burning Theorem,Liam Gupta,History,6,4,2026-11-17,12
+74,Notes from the Garden,Nora Kim,General,6,4,2026-12-12,12
+98,A Crimson Library,Ishita Okafor,Fantasy,6,4,2026-11-30,12
+115,A Forgotten Harbour,Ishita Banerjee,Self-Help,6,4,2026-12-08,12
+24,Hidden Horizon,Siddharth Desai,Fantasy,5,3,2026-11-18,13
+33,The Library of Signal,Aisha Reddy,Biography,5,5,2026-11-27,13
+48,The Life of Karan Pillai,Hana Kim,Biography,5,3,2026-12-08,13
+56,Quiet City,Rahul Rossi,History,5,5,2026-12-06,13
+66,A Glass Theorem,Dev Mehta,Science Fiction,5,4,2026-11-05,13
+73,The Physics of Voyages,Rahul Banerjee,Science,5,4,2026-10-31,13
+77,Notes from the Theorem,Ishita Banerjee,Self-Help,5,4,2026-12-09,13
+90,The Electric Kingdom: A Novel,Hana Kim,History,5,5,2026-12-04,13
+91,Beyond the Paper Kingdom,Kabir Silva,Fantasy,5,4,2026-10-23,13
+94,A Secret Lantern,Samir Larsen,Self-Help,5,3,2026-12-02,13
+102,The Burning Lantern: A Novel,Ravi Mehta,Fantasy,5,4,2026-12-15,13
+104,Understanding the Compass,Maya Larsen,Science,5,3,2026-09-23,13
+112,A Last Kingdom,Elena Mendes,Poetry,5,5,2026-12-02,13
+113,Electric Harbour,Chloe Banerjee,Poetry,5,5,2026-11-19,13
+16,The Garden of Signal,Pooja Banerjee,Fiction,4,4,2026-11-03,14
+17,The Forgotten Signal,Amara Mendes,Fantasy,4,4,2026-11-19,14
+19,The Distant Monsoon: A Novel,Chloe Verma,General,4,2,2026-11-26,14
+23,The Lost Archive,Kavya Okafor,Mystery,4,4,2026-12-09,14
+28,The Broken Century,Siddharth Kulkarni,History,4,4,2026-11-12,14
+30,Notes from the Empire,Samir Larsen,Self-Help,4,3,2026-12-12,14
+41,A Burning Orchard,Pooja Banerjee,Fiction,4,4,2026-12-01,14
+64,The Electric Harbour: A Novel,Vihaan Joshi,Mystery,4,4,2026-11-24,14
+67,The Golden Harbour: A Novel,Meera Mishra,Technology,4,4,2026-11-27,14
+82,The Forgotten Theorem,Ishita Okafor,Mystery,4,4,2026-11-20,14
+89,The Physics of Signals,Nikhil Fernandes,Science,4,4,2026-12-10,14
+93,Beyond the Hidden Voyage,Rahul Banerjee,Biography,4,4,2026-11-30,14
+5,A Lost Voyage,Rahul Banerjee,Technology,3,3,2026-09-02,15
+18,Beyond the Distant Theorem,Daniel Tanaka,Mystery,3,3,2026-11-07,15
+25,The Golden Voyage,Nikhil Fernandes,Children,3,3,2026-10-27,15
+26,A Lost Theorem,Chloe Banerjee,Mystery,3,3,2026-11-29,15
+34,Forgotten Monsoon,Mateo Joshi,Fiction,3,2,2026-11-30,15
+39,Distant Garden,Kavya Okafor,Romance,3,2,2026-12-08,15
+45,Beyond the Lost Empire,Zara Silva,Technology,3,3,2026-11-11,15
+52,Building the Silent Signal,Rahul Rossi,Technology,3,3,2026-11-18,15
+57,Broken Compass,Vihaan Joshi,Science Fiction,3,3,2026-11-22,15
+96,Secret Archive,Siddharth Kulkarni,Mystery,3,3,2026-11-03,15
+101,The Golden Lantern: A Novel,Sofia Mueller,Science Fiction,3,3,2026-11-19,15
+107,The Monsoon of Empire,Arjun Das,Poetry,3,3,2026-11-06,15
+114,The Last Theorem: A Novel,Amara Dubois,Mystery,3,3,2026-11-11,15
+118,A Hidden City,Mateo Joshi,Self-Help,3,2,2026-11-27,15
+44,Building the Paper Letters,Nikhil Pillai,Technology,2,2,2026-11-16,16
+50,The Silent Library: A Novel,Daniel Tanaka,Technology,2,2,2026-09-13,16
+53,Beyond the Lost Theorem,Chloe Verma,Fiction,2,2,2026-11-07,16
+58,The Lost Algorithm: A Novel,Zara Silva,Mystery,2,2,2026-09-19,16
+65,The Horizon of Harbour,Hana Banerjee,Poetry,2,2,2026-11-19,16
+76,Pooja Silva: A Memoir,Karan Haddad,Biography,2,2,2026-12-12,16
+81,Understanding the Signal,Elena Mendes,Science,2,2,2026-12-04,16
+36,A Golden Horizon,Vihaan Joshi,Mystery,1,1,2026-09-16,17
+75,Wandering Kingdom,Ishita Banerjee,Fiction,1,1,2026-10-18,17
+83,Quiet Horizon,Nora Kim,Mystery,1,1,2026-11-22,17
+86,The Last Library,Liam Banerjee,Fantasy,1,1,2026-12-08,17
+110,A Quiet Compass,Nora Dubois,Mystery,1,1,2026-09-11,17

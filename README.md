@@ -116,6 +116,7 @@ All 14 screens are in [`docs/screenshots/`](docs/screenshots/).
 - **Problem statement**: [docs/problem_statement.md](docs/problem_statement.md)
 - **ER diagram**: [docs/er_diagram.md](docs/er_diagram.md) ([PNG](docs/er_diagram.png))
 - **Schema, data dictionary and normalisation**: [docs/schema.md](docs/schema.md)
+- **Power BI dashboard**: [docs/power_bi_guide.md](docs/power_bi_guide.md) (live MySQL connection or the CSVs in `data/powerbi/`)
 - **Data source and cleaning**: [docs/data_source.md](docs/data_source.md) and the generated
   [cleaning report](docs/data_cleaning_report.md)
 

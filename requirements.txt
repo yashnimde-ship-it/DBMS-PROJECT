@@ -1,0 +1,4 @@
+mysql-connector-python>=9.0
+pandas>=2.0
+pytest>=8.0
+matplotlib>=3.8   # only for draw_er_diagram.py / draw_dashboard_preview.py

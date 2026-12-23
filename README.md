@@ -1,7 +1,7 @@
 # 🎬 Movie Ratings & Recommendation Database
 
-A MySQL 8 database built on the real **MovieLens** dataset (@ratings@ ratings of
-@movies@ movies by @users@ users). It stores users, movies, genres, ratings and
+A MySQL 8 database built on the real **MovieLens** dataset (100,832 ratings of
+9,737 movies by 610 users). It stores users, movies, genres, ratings and
 viewing history in normalised tables, enforces the rules **inside MySQL**, and answers
 four questions with views and stored procedures:
 
@@ -52,7 +52,7 @@ Recommendation Database"); the Smart Library project is on the `main` branch.
 
 ## Tech stack
 
-- **MySQL 8.0** (tested on @mysql@), designed for MySQL Workbench
+- **MySQL 8.0** (tested on 8.0.46), designed for MySQL Workbench
 - **Python 3.10+** with pandas (data cleaning, CSV export) and pytest
 - **Power BI Desktop** for the dashboard; matplotlib only for the diagram and preview images
 
@@ -69,9 +69,9 @@ sql/01_schema.sql               tables + constraints
 sql/02_functions_procedures.sql
 sql/03_triggers.sql
 sql/04_views.sql
-sql/05_sample_data.sql          MovieLens + synthetic data (~@sqlmb@ MB, runs in under a minute)
+sql/05_sample_data.sql          MovieLens + synthetic data (~11 MB, runs in under a minute)
 sql/06_crud_and_reports.sql     optional: CRUD demo + required reports
-sql/07_test_cases.sql           optional: SQL self-test -> @sqltests@ x PASS
+sql/07_test_cases.sql           optional: SQL self-test -> 55 x PASS
 ```
 
 > `05_sample_data.sql` is large for the Workbench editor. Use **File → Run SQL Script…**
@@ -104,9 +104,10 @@ CALL sp_popular_by_year(1994, 1999, 3);
 -- 4. recommendations for user 1
 CALL sp_recommend_by_genre(1, 10);
 
--- rate a movie (only works after watching it)
-CALL sp_log_watch(1, 2571, 100, 'tv', @w);
-CALL sp_rate_movie(1, 2571, 4.5, @action);  SELECT @action;
+-- rate a movie (only works after watching it; 1215 = Army of Darkness)
+CALL sp_rate_movie(1, 1215, 4.5, @action);                      -- error: not watched yet
+CALL sp_log_watch(1, 1215, 100, 'tv', @w);
+CALL sp_rate_movie(1, 1215, 4.5, @action);  SELECT @action;     -- INSERTED
 ```
 
 ### 3. Dashboard
@@ -137,12 +138,12 @@ erDiagram
 
 | Table | Rows | Source |
 |---|---:|---|
-| movies | @movies@ | MovieLens |
-| genres | @genres@ | MovieLens |
-| movie_genres | @movie_genres@ | MovieLens |
-| ratings | @ratings@ | MovieLens |
-| users | @users@ | ids from MovieLens; username, e-mail, age group, country **synthetic** |
-| watch_history | @watch_history@ | **synthetic** |
+| movies | 9,737 | MovieLens |
+| genres | 19 | MovieLens |
+| movie_genres | 22,040 | MovieLens |
+| ratings | 100,832 | MovieLens |
+| users | 610 | ids from MovieLens; username, e-mail, age group, country **synthetic** |
+| watch_history | 107,305 | **synthetic** |
 
 Movies, genres and ratings come from **MovieLens `ml-latest-small`** (GroupLens Research,
 University of Minnesota; also on Kaggle), used under its research/education licence and
@@ -168,14 +169,14 @@ python scripts/export_powerbi_csv.py  # data/powerbi/*.csv (needs the database)
 | [`04_views.sql`](sql/04_views.sql) | 10 reporting views (CTEs, window functions) |
 | [`05_sample_data.sql`](sql/05_sample_data.sql) | generated data |
 | [`06_crud_and_reports.sql`](sql/06_crud_and_reports.sql) | CRUD walk-through (rolled back), ALTER, required reports, JOIN/subquery/window examples |
-| [`07_test_cases.sql`](sql/07_test_cases.sql) | `CALL sp_run_tests();`: @sqltests@ self-checking tests |
+| [`07_test_cases.sql`](sql/07_test_cases.sql) | `CALL sp_run_tests();`: 55 self-checking tests |
 
 ## Testing
 
 | Suite | Command | Result |
 |---|---|---|
-| SQL self-test (Workbench) | run `sql/07_test_cases.sql` | **@sqltests@ / @sqltests@ pass** |
-| Python + MySQL integration | `pytest` | **@pytests@ / @pytests@ pass** |
+| SQL self-test (Workbench) | run `sql/07_test_cases.sql` | **55 / 55 pass** |
+| Python + MySQL integration | `pytest` | **20 / 20 pass** |
 
 The tests cover every CHECK, UNIQUE, FK, NOT NULL and ENUM rule; all triggers; both
 transactions, including rollback on failure; the weighted-rating maths; the

@@ -26,7 +26,7 @@ def main() -> None:
     fav = pd.read_csv(CSV / "v_favorite_genre_counts.csv").sort_values("users_with_it_as_favourite")
     genre = pd.read_csv(CSV / "v_genre_stats.csv").sort_values("ratings", ascending=False)
     monthly = pd.read_csv(CSV / "v_monthly_activity.csv")
-    dist = pd.read_csv(CSV / "v_rating_distribution.csv")
+    dist = pd.read_csv(CSV / "v_rating_distribution.csv").sort_values("rating")
     users = pd.read_csv(CSV / "v_user_summary.csv")
     devices = pd.read_csv(CSV / "v_device_stats.csv")
 

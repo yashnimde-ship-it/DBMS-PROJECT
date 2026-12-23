@@ -13,8 +13,8 @@ together with GroupLens's own `README.txt`, which contains the licence.
 
 ### Licence and citation
 
-MovieLens data may be used for research and education and redistributed (also in
-changed form) under the same conditions, as long as:
+GroupLens allows the data set to be used "for any research purposes" and to be
+redistributed, including transformations, under the same conditions, as long as:
 
 - it is **not used commercially** without permission from GroupLens;
 - you **do not claim endorsement** by the University of Minnesota or GroupLens;
@@ -25,7 +25,8 @@ changed form) under the same conditions, as long as:
 > https://doi.org/10.1145/2827872
 
 The full terms are in `data/raw/ml-latest-small/README.txt`. This project is a
-non-commercial college assignment.
+non-commercial college assignment. `tags.csv` (3,683 free-text tags) is kept with the
+raw files but not loaded, because the project's tables do not include tags.
 
 ### Why the synthetic parts
 

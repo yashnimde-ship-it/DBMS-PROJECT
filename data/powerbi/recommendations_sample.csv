@@ -1,0 +1,501 @@
+user_id,rec_rank,movie_id,title,release_year,genres,num_ratings,weighted_rating,because_you_like,score
+1,1,1215,Army of Darkness,1993,Action|Adventure|Comedy|Fantasy|Horror,51,3.951,"Action, Adventure, Comedy",3.9514
+1,2,119145,Kingsman: The Secret Service,2015,Action|Adventure|Comedy|Crime,36,3.881,"Action, Adventure, Comedy",3.8814
+1,3,8961,The Incredibles,2004,Action|Adventure|Animation|Children|Comedy,125,3.811,"Action, Adventure, Comedy",3.8114
+1,4,152081,Zootopia,2016,Action|Adventure|Animation|Children|Comedy,32,3.798,"Action, Adventure, Comedy",3.7984
+1,5,108932,The Lego Movie,2014,Action|Adventure|Animation|Children|Comedy|Fantasy,31,3.781,"Action, Adventure, Comedy",3.7814
+1,6,6539,Pirates of the Caribbean: The Curse of the Black Pearl,2003,Action|Adventure|Comedy|Fantasy,149,3.761,"Action, Adventure, Comedy",3.7614
+1,7,1527,The Fifth Element,1997,Action|Adventure|Comedy|Sci-Fi,116,3.726,"Action, Adventure, Comedy",3.7264
+1,8,91542,Sherlock Holmes: A Game of Shadows,2011,Action|Adventure|Comedy|Crime|Mystery|Thriller,38,3.709,"Action, Adventure, Comedy",3.7094
+1,9,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Action, Adventure, Comedy",3.6734
+1,10,112,Rumble in the Bronx (Hont faan kui),1995,Action|Adventure|Comedy|Crime,46,3.536,"Action, Adventure, Comedy",3.5364
+2,1,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Drama, Action, Crime",4.2390
+2,2,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Action, Crime",4.0850
+2,3,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Action, Crime",4.0710
+2,4,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Drama, Action, Crime",3.9830
+2,5,54997,3:10 to Yuma,2007,Action|Crime|Drama|Western,25,3.901,"Drama, Action, Crime",3.9010
+2,6,2194,The Untouchables,1987,Action|Crime|Drama,65,3.880,"Drama, Action, Crime",3.8800
+2,7,4262,Scarface,1983,Action|Crime|Drama,67,3.877,"Drama, Action, Crime",3.8770
+2,8,49530,Blood Diamond,2006,Action|Adventure|Crime|Drama|Thriller|War,53,3.723,"Drama, Action, Crime",3.7230
+2,9,36529,Lord of War,2005,Action|Crime|Drama|Thriller|War,35,3.667,"Drama, Action, Crime",3.6670
+2,10,2000,Lethal Weapon,1987,Action|Comedy|Crime|Drama,75,3.653,"Drama, Action, Crime",3.6530
+3,1,1200,Aliens,1986,Action|Adventure|Horror|Sci-Fi,126,3.930,"Sci-Fi, Action, Horror",3.9300
+3,2,6502,28 Days Later,2002,Action|Horror|Sci-Fi,58,3.905,"Sci-Fi, Action, Horror",3.9050
+3,3,610,Heavy Metal,1981,Action|Adventure|Animation|Horror|Sci-Fi,33,3.535,"Sci-Fi, Action, Horror",3.5350
+3,4,56174,I Am Legend,2007,Action|Horror|IMAX|Sci-Fi|Thriller,62,3.486,"Sci-Fi, Action, Horror",3.4860
+3,5,52281,Grindhouse,2007,Action|Crime|Horror|Sci-Fi|Thriller,27,3.446,"Sci-Fi, Action, Horror",3.4460
+3,6,94864,Prometheus,2012,Action|Horror|IMAX|Sci-Fi,27,3.352,"Sci-Fi, Action, Horror",3.3520
+3,7,1320,Alien³ (a.k.a. Alien 3),1992,Action|Horror|Sci-Fi|Thriller,47,3.211,"Sci-Fi, Action, Horror",3.2110
+3,8,5219,Resident Evil,2002,Action|Horror|Sci-Fi|Thriller,30,3.188,"Sci-Fi, Action, Horror",3.1880
+3,9,260,Star Wars: Episode IV - A New Hope,1977,Action|Adventure|Sci-Fi,251,4.203,"Sci-Fi, Action",3.0434
+3,10,1196,Star Wars: Episode V - The Empire Strikes Back,1980,Action|Adventure|Sci-Fi,211,4.183,"Sci-Fi, Action",3.0289
+4,1,356,Forrest Gump,1994,Comedy|Drama|Romance|War,329,4.145,"Drama, Comedy, Romance",4.1450
+4,2,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+4,3,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy, Romance",4.0000
+4,4,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+4,5,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+4,6,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+4,7,5902,Adaptation,2002,Comedy|Drama|Romance,46,3.866,"Drama, Comedy, Romance",3.8660
+4,8,88163,"Crazy, Stupid, Love.",2011,Comedy|Drama|Romance,31,3.866,"Drama, Comedy, Romance",3.8660
+4,9,909,The Apartment,1960,Comedy|Drama|Romance,27,3.838,"Drama, Comedy, Romance",3.8380
+4,10,2248,Say Anything...,1989,Comedy|Drama|Romance,39,3.837,"Drama, Comedy, Romance",3.8370
+5,1,858,The Godfather,1972,Crime|Drama,192,4.250,"Drama, Crime",3.1875
+5,2,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Drama, Crime",3.1793
+5,3,1221,The Godfather: Part II,1974,Crime|Drama,129,4.205,"Drama, Crime",3.1538
+5,4,1213,Goodfellas,1990,Crime|Drama,126,4.195,"Drama, Crime",3.1463
+5,5,58559,The Dark Knight,2008,Action|Crime|Drama|IMAX,149,4.192,"Drama, Crime",3.1440
+5,6,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Crime",3.1410
+5,7,2329,American History X,1998,Crime|Drama,129,4.166,"Drama, Crime",3.1245
+5,8,3147,The Green Mile,1999,Crime|Drama,111,4.095,"Drama, Crime",3.0713
+5,9,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Crime",3.0638
+5,10,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Crime",3.0533
+6,1,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy, Romance",4.1030
+6,2,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy, Romance",4.0820
+6,3,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+6,4,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy, Romance",4.0000
+6,5,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+6,6,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+6,7,914,My Fair Lady,1964,Comedy|Drama|Musical|Romance,35,3.923,"Drama, Comedy, Romance",3.9230
+6,8,58,"The Postman (Postino, Il)",1994,Comedy|Drama|Romance,37,3.915,"Drama, Comedy, Romance",3.9150
+6,9,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+6,10,88163,"Crazy, Stupid, Love.",2011,Comedy|Drama|Romance,31,3.866,"Drama, Comedy, Romance",3.8660
+7,1,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Action, Adventure, Drama",4.0710
+7,2,1262,The Great Escape,1963,Action|Adventure|Drama|War,43,4.010,"Action, Adventure, Drama",4.0100
+7,3,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Adventure, Drama",3.8850
+7,4,3000,Princess Mononoke (Mononoke-hime),1997,Action|Adventure|Animation|Drama|Fantasy,48,3.880,"Action, Adventure, Drama",3.8800
+7,5,88125,Harry Potter and the Deathly Hallows: Part 2,2011,Action|Adventure|Drama|Fantasy|IMAX|Mystery,50,3.842,"Action, Adventure, Drama",3.8420
+7,6,1287,Ben-Hur,1959,Action|Adventure|Drama,34,3.841,"Action, Adventure, Drama",3.8410
+7,7,7090,Hero (Ying xiong),2002,Action|Adventure|Drama,38,3.834,"Action, Adventure, Drama",3.8340
+7,8,55247,Into the Wild,2007,Action|Adventure|Drama,41,3.824,"Action, Adventure, Drama",3.8240
+7,9,5064,The Count of Monte Cristo,2002,Action|Adventure|Drama|Thriller,32,3.750,"Action, Adventure, Drama",3.7500
+7,10,49530,Blood Diamond,2006,Action|Adventure|Crime|Drama|Thriller|War,53,3.723,"Action, Adventure, Drama",3.7230
+8,1,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Thriller, Drama, Adventure",4.0714
+8,2,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Thriller, Drama, Adventure",3.8854
+8,3,2871,Deliverance,1972,Adventure|Drama|Thriller,30,3.800,"Thriller, Drama, Adventure",3.8004
+8,4,5064,The Count of Monte Cristo,2002,Action|Adventure|Drama|Thriller,32,3.750,"Drama, Thriller, Adventure",3.7504
+8,5,49530,Blood Diamond,2006,Action|Adventure|Crime|Drama|Thriller|War,53,3.723,"Thriller, Drama, Adventure",3.7234
+8,6,2403,First Blood (Rambo: First Blood),1982,Action|Adventure|Drama|Thriller,30,3.538,"Thriller, Drama, Adventure",3.5384
+8,7,91500,The Hunger Games,2012,Action|Adventure|Drama|Sci-Fi|Thriller,54,3.446,"Drama, Thriller, Adventure",3.4463
+8,8,41569,King Kong,2005,Action|Adventure|Drama|Fantasy|Thriller,40,3.420,"Drama, Thriller, Adventure",3.4203
+8,9,8972,National Treasure,2004,Action|Adventure|Drama|Mystery|Thriller,38,3.313,"Thriller, Drama, Adventure",3.3133
+8,10,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Thriller, Drama",3.1403
+9,1,1884,Fear and Loathing in Las Vegas,1998,Adventure|Comedy|Drama,46,3.884,"Drama, Comedy, Adventure",3.8840
+9,2,46578,Little Miss Sunshine,2006,Adventure|Comedy|Drama,77,3.839,"Drama, Comedy, Adventure",3.8390
+9,3,134853,Inside Out,2015,Adventure|Animation|Children|Comedy|Drama|Fantasy,43,3.755,"Drama, Comedy, Adventure",3.7550
+9,4,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Drama, Comedy, Adventure",3.6730
+9,5,1907,Mulan,1998,Adventure|Animation|Children|Comedy|Drama|Musical|Romance,45,3.555,"Drama, Comedy, Adventure",3.5550
+9,6,296,Pulp Fiction,1994,Comedy|Crime|Drama|Thriller,307,4.175,"Drama, Comedy",3.2473
+9,7,356,Forrest Gump,1994,Comedy|Drama|Romance|War,329,4.145,"Drama, Comedy",3.2240
+9,8,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy",3.1913
+9,9,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Drama, Comedy",3.1765
+9,10,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy",3.1750
+10,1,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy, Romance",4.1030
+10,2,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy, Romance",4.0820
+10,3,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+10,4,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+10,5,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+10,6,914,My Fair Lady,1964,Comedy|Drama|Musical|Romance,35,3.923,"Drama, Comedy, Romance",3.9230
+10,7,58,"The Postman (Postino, Il)",1994,Comedy|Drama|Romance,37,3.915,"Drama, Comedy, Romance",3.9150
+10,8,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+10,9,5902,Adaptation,2002,Comedy|Drama|Romance,46,3.866,"Drama, Comedy, Romance",3.8660
+10,10,909,The Apartment,1960,Comedy|Drama|Romance,27,3.838,"Drama, Comedy, Romance",3.8380
+11,1,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Action, Thriller, Drama",4.2390
+11,2,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Action, Thriller, Drama",4.0850
+11,3,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Action, Thriller, Drama",4.0710
+11,4,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Action, Thriller, Drama",4.0300
+11,5,3681,For a Few Dollars More (Per qualche dollaro in più),1965,Action|Drama|Thriller|Western,33,4.000,"Action, Thriller, Drama",4.0000
+11,6,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Action, Drama, Thriller",3.9830
+11,7,69481,The Hurt Locker,2008,Action|Drama|Thriller|War,34,3.932,"Action, Thriller, Drama",3.9320
+11,8,60684,Watchmen,2009,Action|Drama|IMAX|Mystery|Sci-Fi|Thriller,43,3.897,"Action, Thriller, Drama",3.8970
+11,9,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Thriller, Drama",3.8850
+11,10,7438,Kill Bill: Vol. 2,2004,Action|Drama|Thriller,110,3.838,"Action, Drama, Thriller",3.8380
+12,1,356,Forrest Gump,1994,Comedy|Drama|Romance|War,329,4.145,"Romance, Drama, Comedy",4.1446
+12,2,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Romance, Comedy, Drama",4.1026
+12,3,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Romance, Drama, Comedy",4.0816
+12,4,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Romance, Drama, Comedy",4.0696
+12,5,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Romance, Comedy, Drama",3.9996
+12,6,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Romance, Comedy, Drama",3.9696
+12,7,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Romance, Drama, Comedy",3.9656
+12,8,914,My Fair Lady,1964,Comedy|Drama|Musical|Romance,35,3.923,"Romance, Comedy, Drama",3.9226
+12,9,58,"The Postman (Postino, Il)",1994,Comedy|Drama|Romance,37,3.915,"Romance, Comedy, Drama",3.9146
+12,10,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Romance, Comedy, Drama",3.9026
+13,1,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Drama, Action, Thriller",4.2386
+13,2,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Action, Thriller",4.0846
+13,3,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Action, Thriller",4.0706
+13,4,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Drama, Action, Thriller",4.0296
+13,5,3681,For a Few Dollars More (Per qualche dollaro in più),1965,Action|Drama|Thriller|Western,33,4.000,"Drama, Action, Thriller",3.9996
+13,6,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Drama, Action, Thriller",3.9826
+13,7,69481,The Hurt Locker,2008,Action|Drama|Thriller|War,34,3.932,"Action, Drama, Thriller",3.9316
+13,8,60684,Watchmen,2009,Action|Drama|IMAX|Mystery|Sci-Fi|Thriller,43,3.897,"Action, Drama, Thriller",3.8966
+13,9,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Drama, Thriller",3.8846
+13,10,7438,Kill Bill: Vol. 2,2004,Action|Drama|Thriller,110,3.838,"Drama, Action, Thriller",3.8376
+14,1,44555,The Lives of Others (Das leben der Anderen),2006,Drama|Romance|Thriller,34,3.978,"Drama, Thriller, Romance",3.9780
+14,2,903,Vertigo,1958,Drama|Mystery|Romance|Thriller,60,3.950,"Drama, Thriller, Romance",3.9500
+14,3,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Drama, Thriller, Romance",3.7740
+14,4,1674,Witness,1985,Drama|Romance|Thriller,40,3.620,"Drama, Thriller, Romance",3.6200
+14,5,1094,The Crying Game,1992,Drama|Romance|Thriller,42,3.452,"Drama, Thriller, Romance",3.4520
+14,6,587,Ghost,1990,Comedy|Drama|Fantasy|Romance|Thriller,115,3.440,"Drama, Thriller, Romance",3.4400
+14,7,6953,21 Grams,2003,Crime|Drama|Mystery|Romance|Thriller,25,3.358,"Drama, Thriller, Romance",3.3580
+14,8,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Drama, Thriller",3.2216
+14,9,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Thriller",3.1829
+14,10,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Thriller",3.1046
+15,1,2761,The Iron Giant,1999,Adventure|Animation|Children|Drama|Sci-Fi,39,3.939,"Sci-Fi, Drama, Adventure",3.9394
+15,2,29,"The City of Lost Children (Cité des enfants perdus, La)",1995,Adventure|Drama|Fantasy|Mystery|Sci-Fi,38,3.907,"Sci-Fi, Drama, Adventure",3.9074
+15,3,924,2001: A Space Odyssey,1968,Adventure|Drama|Sci-Fi,109,3.862,"Sci-Fi, Drama, Adventure",3.8624
+15,4,3471,Close Encounters of the Third Kind,1977,Adventure|Drama|Sci-Fi,60,3.707,"Sci-Fi, Drama, Adventure",3.7074
+15,5,329,Star Trek: Generations,1994,Adventure|Drama|Sci-Fi,108,3.403,"Sci-Fi, Drama, Adventure",3.4033
+15,6,8361,The Day After Tomorrow,2004,Action|Adventure|Drama|Sci-Fi|Thriller,50,3.125,"Sci-Fi, Drama, Adventure",3.1253
+15,7,7361,Eternal Sunshine of the Spotless Mind,2004,Drama|Romance|Sci-Fi,131,4.114,"Sci-Fi, Drama",2.9539
+15,8,4643,Planet of the Apes,2001,Action|Adventure|Drama|Sci-Fi,49,2.873,"Sci-Fi, Drama, Adventure",2.8733
+15,9,1206,A Clockwork Orange,1971,Crime|Drama|Sci-Fi|Thriller,120,3.958,"Sci-Fi, Drama",2.8418
+15,10,4878,Donnie Darko,2001,Drama|Mystery|Sci-Fi|Thriller,109,3.941,"Sci-Fi, Drama",2.8296
+16,1,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Thriller, Crime",4.1880
+16,2,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Thriller, Crime",4.0850
+16,3,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Thriller, Crime",4.0710
+16,4,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Drama, Thriller, Crime",4.0300
+16,5,1206,A Clockwork Orange,1971,Crime|Drama|Sci-Fi|Thriller,120,3.958,"Drama, Thriller, Crime",3.9580
+16,6,4034,Traffic,2000,Crime|Drama|Thriller,70,3.850,"Drama, Thriller, Crime",3.8500
+16,7,2186,Strangers on a Train,1951,Crime|Drama|Film-Noir|Thriller,25,3.843,"Drama, Thriller, Crime",3.8430
+16,8,55765,American Gangster,2007,Crime|Drama|Thriller,37,3.820,"Drama, Thriller, Crime",3.8200
+16,9,67255,The Girl with the Dragon Tattoo (Män som hatar kvinnor),2009,Crime|Drama|Mystery|Thriller,25,3.815,"Drama, Thriller, Crime",3.8150
+16,10,4848,Mulholland Drive,2001,Crime|Drama|Film-Noir|Mystery|Thriller,51,3.787,"Drama, Thriller, Crime",3.7870
+17,1,1262,The Great Escape,1963,Action|Adventure|Drama|War,43,4.010,"Drama, Action, Adventure",4.0100
+17,2,3578,Gladiator,2000,Action|Adventure|Drama,170,3.914,"Drama, Action, Adventure",3.9140
+17,3,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Drama, Action, Adventure",3.8850
+17,4,3000,Princess Mononoke (Mononoke-hime),1997,Action|Adventure|Animation|Drama|Fantasy,48,3.880,"Drama, Action, Adventure",3.8800
+17,5,7143,The Last Samurai,2003,Action|Adventure|Drama|War,62,3.847,"Drama, Action, Adventure",3.8470
+17,6,88125,Harry Potter and the Deathly Hallows: Part 2,2011,Action|Adventure|Drama|Fantasy|IMAX|Mystery,50,3.842,"Drama, Action, Adventure",3.8420
+17,7,1287,Ben-Hur,1959,Action|Adventure|Drama,34,3.841,"Drama, Action, Adventure",3.8410
+17,8,7090,Hero (Ying xiong),2002,Action|Adventure|Drama,38,3.834,"Drama, Action, Adventure",3.8340
+17,9,55247,Into the Wild,2007,Action|Adventure|Drama,41,3.824,"Drama, Action, Adventure",3.8240
+17,10,5064,The Count of Monte Cristo,2002,Action|Adventure|Drama|Thriller,32,3.750,"Drama, Action, Adventure",3.7500
+18,1,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Thriller, Crime",4.0710
+18,2,4034,Traffic,2000,Crime|Drama|Thriller,70,3.850,"Drama, Thriller, Crime",3.8500
+18,3,2186,Strangers on a Train,1951,Crime|Drama|Film-Noir|Thriller,25,3.843,"Drama, Thriller, Crime",3.8430
+18,4,4848,Mulholland Drive,2001,Crime|Drama|Film-Noir|Mystery|Thriller,51,3.787,"Drama, Thriller, Crime",3.7870
+18,5,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Drama, Thriller, Crime",3.7740
+18,6,4776,Training Day,2001,Crime|Drama|Thriller,51,3.746,"Drama, Thriller, Crime",3.7460
+18,7,49530,Blood Diamond,2006,Action|Adventure|Crime|Drama|Thriller|War,53,3.723,"Drama, Thriller, Crime",3.7230
+18,8,7445,Man on Fire,2004,Action|Crime|Drama|Mystery|Thriller,35,3.600,"Drama, Thriller, Crime",3.6000
+18,9,59369,Taken,2008,Action|Crime|Drama|Thriller,42,3.597,"Drama, Thriller, Crime",3.5970
+18,10,349,Clear and Present Danger,1994,Action|Crime|Drama|Thriller,110,3.596,"Drama, Thriller, Crime",3.5960
+19,1,8961,The Incredibles,2004,Action|Adventure|Animation|Children|Comedy,125,3.811,"Comedy, Adventure, Action",3.8110
+19,2,152081,Zootopia,2016,Action|Adventure|Animation|Children|Comedy,32,3.798,"Comedy, Adventure, Action",3.7980
+19,3,122904,Deadpool,2016,Action|Adventure|Comedy|Sci-Fi,54,3.782,"Comedy, Adventure, Action",3.7820
+19,4,108932,The Lego Movie,2014,Action|Adventure|Animation|Children|Comedy|Fantasy,31,3.781,"Comedy, Adventure, Action",3.7810
+19,5,6539,Pirates of the Caribbean: The Curse of the Black Pearl,2003,Action|Adventure|Comedy|Fantasy,149,3.761,"Comedy, Adventure, Action",3.7610
+19,6,91542,Sherlock Holmes: A Game of Shadows,2011,Action|Adventure|Comedy|Crime|Mystery|Thriller,38,3.709,"Comedy, Adventure, Action",3.7090
+19,7,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Comedy, Adventure, Action",3.6730
+19,8,112,Rumble in the Bronx (Hont faan kui),1995,Action|Adventure|Comedy|Crime,46,3.536,"Comedy, Adventure, Action",3.5360
+19,9,61132,Tropic Thunder,2008,Action|Adventure|Comedy|War,33,3.500,"Comedy, Adventure, Action",3.5000
+19,10,8917,Team America: World Police,2004,Action|Adventure|Animation|Comedy,32,3.477,"Comedy, Adventure, Action",3.4770
+20,1,78499,Toy Story 3,2010,Adventure|Animation|Children|Comedy|Fantasy|IMAX,55,4.016,"Children, Comedy, Animation",4.0156
+20,2,1223,A Grand Day Out with Wallace and Gromit,1989,Adventure|Animation|Children|Comedy|Sci-Fi,28,3.935,"Children, Comedy, Animation",3.9346
+20,3,6377,Finding Nemo,2003,Adventure|Animation|Children|Comedy,141,3.931,"Children, Comedy, Animation",3.9306
+20,4,1,Toy Story,1995,Adventure|Animation|Children|Comedy|Fantasy,215,3.902,"Children, Comedy, Animation",3.9016
+20,5,745,Wallace & Gromit: A Close Shave,1995,Animation|Children|Comedy,48,3.828,"Children, Comedy, Animation",3.8276
+20,6,8961,The Incredibles,2004,Action|Adventure|Animation|Children|Comedy,125,3.811,"Children, Comedy, Animation",3.8106
+20,7,152081,Zootopia,2016,Action|Adventure|Animation|Children|Comedy,32,3.798,"Children, Comedy, Animation",3.7976
+20,8,108932,The Lego Movie,2014,Action|Adventure|Animation|Children|Comedy|Fantasy,31,3.781,"Children, Comedy, Animation",3.7806
+20,9,134853,Inside Out,2015,Adventure|Animation|Children|Comedy|Drama|Fantasy,43,3.755,"Children, Comedy, Animation",3.7546
+20,10,79091,Despicable Me,2010,Animation|Children|Comedy|Crime,38,3.646,"Children, Comedy, Animation",3.6456
+21,1,1197,The Princess Bride,1987,Action|Adventure|Comedy|Fantasy|Romance,142,4.184,"Adventure, Action, Comedy",4.1840
+21,2,1215,Army of Darkness,1993,Action|Adventure|Comedy|Fantasy|Horror,51,3.951,"Adventure, Action, Comedy",3.9510
+21,3,3740,Big Trouble in Little China,1986,Action|Adventure|Comedy|Fantasy,28,3.764,"Adventure, Action, Comedy",3.7640
+21,4,91542,Sherlock Holmes: A Game of Shadows,2011,Action|Adventure|Comedy|Crime|Mystery|Thriller,38,3.709,"Adventure, Action, Comedy",3.7090
+21,5,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Adventure, Action, Comedy",3.6730
+21,6,2005,The Goonies,1985,Action|Adventure|Children|Comedy|Fantasy,57,3.560,"Adventure, Action, Comedy",3.5600
+21,7,112,Rumble in the Bronx (Hont faan kui),1995,Action|Adventure|Comedy|Crime,46,3.536,"Adventure, Action, Comedy",3.5360
+21,8,1517,Austin Powers: International Man of Mystery,1997,Action|Adventure|Comedy,100,3.532,"Adventure, Action, Comedy",3.5320
+21,9,61132,Tropic Thunder,2008,Action|Adventure|Comedy|War,33,3.500,"Adventure, Action, Comedy",3.5000
+21,10,380,True Lies,1994,Action|Adventure|Comedy|Romance|Thriller,178,3.497,"Adventure, Action, Comedy",3.4970
+22,1,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Thriller, Action",4.0850
+22,2,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Thriller, Action",4.0710
+22,3,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Drama, Thriller, Action",4.0300
+22,4,3681,For a Few Dollars More (Per qualche dollaro in più),1965,Action|Drama|Thriller|Western,33,4.000,"Drama, Thriller, Action",4.0000
+22,5,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Drama, Thriller, Action",3.9830
+22,6,69481,The Hurt Locker,2008,Action|Drama|Thriller|War,34,3.932,"Drama, Thriller, Action",3.9320
+22,7,60684,Watchmen,2009,Action|Drama|IMAX|Mystery|Sci-Fi|Thriller,43,3.897,"Drama, Thriller, Action",3.8970
+22,8,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Drama, Thriller, Action",3.8850
+22,9,7022,Battle Royale (Batoru rowaiaru),2000,Action|Drama|Horror|Thriller,30,3.825,"Drama, Thriller, Action",3.8250
+22,10,51935,Shooter,2007,Action|Drama|Thriller,25,3.758,"Drama, Thriller, Action",3.7580
+23,1,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Drama, Mystery, Crime",4.0296
+23,2,67255,The Girl with the Dragon Tattoo (Män som hatar kvinnor),2009,Crime|Drama|Mystery|Thriller,25,3.815,"Drama, Crime, Mystery",3.8146
+23,3,4848,Mulholland Drive,2001,Crime|Drama|Film-Noir|Mystery|Thriller,51,3.787,"Drama, Crime, Mystery",3.7866
+23,4,44665,Lucky Number Slevin,2006,Crime|Drama|Mystery,38,3.782,"Drama, Crime, Mystery",3.7816
+23,5,6870,Mystic River,2003,Crime|Drama|Mystery,52,3.678,"Drama, Mystery, Crime",3.6776
+23,6,628,Primal Fear,1996,Crime|Drama|Mystery|Thriller,35,3.612,"Drama, Crime, Mystery",3.6116
+23,7,7445,Man on Fire,2004,Action|Crime|Drama|Mystery|Thriller,35,3.600,"Drama, Mystery, Crime",3.5996
+23,8,2058,The Negotiator,1998,Action|Crime|Drama|Mystery|Thriller,30,3.388,"Drama, Mystery, Crime",3.3877
+23,9,2023,The Godfather: Part III,1990,Crime|Drama|Mystery|Thriller,45,3.382,"Drama, Crime, Mystery",3.3817
+23,10,6953,21 Grams,2003,Crime|Drama|Mystery|Romance|Thriller,25,3.358,"Drama, Crime, Mystery",3.3577
+24,1,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Action, Drama, Comedy",3.6730
+24,2,2000,Lethal Weapon,1987,Action|Comedy|Crime|Drama,75,3.653,"Action, Drama, Comedy",3.6530
+24,3,4085,Beverly Hills Cop,1984,Action|Comedy|Crime|Drama,46,3.420,"Action, Drama, Comedy",3.4200
+24,4,145,Bad Boys,1995,Action|Comedy|Crime|Drama|Thriller,51,3.287,"Action, Drama, Comedy",3.2870
+24,5,2001,Lethal Weapon 2,1989,Action|Comedy|Crime|Drama,47,3.237,"Action, Drama, Comedy",3.2370
+24,6,2002,Lethal Weapon 3,1992,Action|Comedy|Crime|Drama,46,3.036,"Action, Drama, Comedy",3.0360
+24,7,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Action, Drama",2.9253
+24,8,1208,Apocalypse Now,1979,Action|Drama|War,107,4.158,"Action, Drama",2.8694
+24,9,7153,The Lord of the Rings: The Return of the King,2003,Action|Adventure|Drama|Fantasy,185,4.087,"Action, Drama",2.8204
+24,10,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Action, Drama",2.8191
+25,1,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Action, Adventure, Drama",4.0714
+25,2,2019,Seven Samurai (Shichinin no samurai),1954,Action|Adventure|Drama,48,4.069,"Action, Adventure, Drama",4.0694
+25,3,1262,The Great Escape,1963,Action|Adventure|Drama|War,43,4.010,"Action, Adventure, Drama",4.0104
+25,4,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Adventure, Drama",3.8854
+25,5,3000,Princess Mononoke (Mononoke-hime),1997,Action|Adventure|Animation|Drama|Fantasy,48,3.880,"Action, Adventure, Drama",3.8804
+25,6,7143,The Last Samurai,2003,Action|Adventure|Drama|War,62,3.847,"Action, Adventure, Drama",3.8474
+25,7,88125,Harry Potter and the Deathly Hallows: Part 2,2011,Action|Adventure|Drama|Fantasy|IMAX|Mystery,50,3.842,"Action, Adventure, Drama",3.8424
+25,8,1287,Ben-Hur,1959,Action|Adventure|Drama,34,3.841,"Action, Adventure, Drama",3.8414
+25,9,7090,Hero (Ying xiong),2002,Action|Adventure|Drama,38,3.834,"Action, Adventure, Drama",3.8344
+25,10,55247,Into the Wild,2007,Action|Adventure|Drama,41,3.824,"Action, Adventure, Drama",3.8244
+26,1,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Thriller, Crime, Drama",4.2390
+26,2,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Thriller, Crime, Drama",4.1880
+26,3,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Thriller, Crime, Drama",4.0850
+26,4,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Thriller, Crime, Drama",4.0840
+26,5,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Thriller, Crime, Drama",4.0710
+26,6,111,Taxi Driver,1976,Crime|Drama|Thriller,104,4.053,"Thriller, Crime, Drama",4.0530
+26,7,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Thriller, Crime, Drama",4.0300
+26,8,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Thriller, Crime, Drama",4.0300
+26,9,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Thriller, Crime, Drama",3.9830
+26,10,1206,A Clockwork Orange,1971,Crime|Drama|Sci-Fi|Thriller,120,3.958,"Thriller, Crime, Drama",3.9580
+27,1,7153,The Lord of the Rings: The Return of the King,2003,Action|Adventure|Drama|Fantasy,185,4.087,"Adventure, Drama, Action",4.0866
+27,2,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Adventure, Drama, Action",4.0706
+27,3,2019,Seven Samurai (Shichinin no samurai),1954,Action|Adventure|Drama,48,4.069,"Adventure, Drama, Action",4.0686
+27,4,3578,Gladiator,2000,Action|Adventure|Drama,170,3.914,"Adventure, Drama, Action",3.9136
+27,5,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Adventure, Drama, Action",3.8846
+27,6,3000,Princess Mononoke (Mononoke-hime),1997,Action|Adventure|Animation|Drama|Fantasy,48,3.880,"Adventure, Drama, Action",3.8796
+27,7,7143,The Last Samurai,2003,Action|Adventure|Drama|War,62,3.847,"Adventure, Drama, Action",3.8466
+27,8,88125,Harry Potter and the Deathly Hallows: Part 2,2011,Action|Adventure|Drama|Fantasy|IMAX|Mystery,50,3.842,"Adventure, Drama, Action",3.8416
+27,9,7090,Hero (Ying xiong),2002,Action|Adventure|Drama,38,3.834,"Adventure, Drama, Action",3.8336
+27,10,55247,Into the Wild,2007,Action|Adventure|Drama,41,3.824,"Adventure, Drama, Action",3.8236
+28,1,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Drama, Action, Sci-Fi",4.0300
+28,2,2529,Planet of the Apes,1968,Action|Drama|Sci-Fi,56,3.758,"Drama, Action, Sci-Fi",3.7580
+28,3,85414,Source Code,2011,Action|Drama|Mystery|Sci-Fi|Thriller,34,3.580,"Drama, Action, Sci-Fi",3.5800
+28,4,1396,Sneakers,1992,Action|Comedy|Crime|Drama|Sci-Fi,46,3.483,"Drama, Action, Sci-Fi",3.4830
+28,5,88744,Rise of the Planet of the Apes,2011,Action|Drama|Sci-Fi|Thriller,27,3.473,"Drama, Action, Sci-Fi",3.4730
+28,6,91500,The Hunger Games,2012,Action|Adventure|Drama|Sci-Fi|Thriller,54,3.446,"Drama, Action, Sci-Fi",3.4460
+28,7,292,Outbreak,1995,Action|Drama|Sci-Fi|Thriller,101,3.433,"Drama, Action, Sci-Fi",3.4330
+28,8,198,Strange Days,1995,Action|Crime|Drama|Mystery|Sci-Fi|Thriller,28,3.316,"Drama, Action, Sci-Fi",3.3160
+28,9,2393,Star Trek: Insurrection,1998,Action|Drama|Romance|Sci-Fi,33,3.233,"Drama, Action, Sci-Fi",3.2330
+28,10,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Action",3.0740
+29,1,68157,Inglourious Basterds,2009,Action|Drama|War,88,4.072,"Drama, Action, War",4.0720
+29,2,1233,"Boot, Das (Boat, The)",1981,Action|Drama|War,40,4.070,"Drama, Action, War",4.0700
+29,3,110,Braveheart,1995,Action|Drama|War,237,4.010,"Drama, Action, War",4.0100
+29,4,69481,The Hurt Locker,2008,Action|Drama|Thriller|War,34,3.932,"Drama, Action, War",3.9320
+29,5,7143,The Last Samurai,2003,Action|Adventure|Drama|War,62,3.847,"Drama, Action, War",3.8470
+29,6,49530,Blood Diamond,2006,Action|Adventure|Crime|Drama|Thriller|War,53,3.723,"Drama, Action, War",3.7230
+29,7,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Drama, Action, War",3.6730
+29,8,36529,Lord of War,2005,Action|Crime|Drama|Thriller|War,35,3.667,"Drama, Action, War",3.6670
+29,9,151,Rob Roy,1995,Action|Drama|Romance|War,44,3.537,"Drama, Action, War",3.5370
+29,10,3753,The Patriot,2000,Action|Drama|War,68,3.455,"Drama, Action, War",3.4550
+30,1,3703,The Road Warrior (Mad Max 2),1981,Action|Adventure|Sci-Fi|Thriller,40,3.930,"Action, Adventure, Sci-Fi",3.9300
+30,2,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Adventure, Sci-Fi",3.8850
+30,3,34405,Serenity,2005,Action|Adventure|Sci-Fi,50,3.867,"Action, Adventure, Sci-Fi",3.8670
+30,4,1356,Star Trek: First Contact,1996,Action|Adventure|Sci-Fi|Thriller,91,3.842,"Action, Adventure, Sci-Fi",3.8420
+30,5,89745,The Avengers,2012,Action|Adventure|IMAX|Sci-Fi,69,3.823,"Action, Adventure, Sci-Fi",3.8230
+30,6,122918,Guardians of the Galaxy 2,2017,Action|Adventure|Sci-Fi,27,3.811,"Action, Adventure, Sci-Fi",3.8110
+30,7,166528,Rogue One: A Star Wars Story,2016,Action|Adventure|Fantasy|Sci-Fi,27,3.811,"Action, Adventure, Sci-Fi",3.8110
+30,8,122886,Star Wars: Episode VII - The Force Awakens,2015,Action|Adventure|Fantasy|IMAX|Sci-Fi,41,3.785,"Action, Adventure, Sci-Fi",3.7850
+30,9,8636,Spider-Man 2,2004,Action|Adventure|IMAX|Sci-Fi,79,3.770,"Action, Adventure, Sci-Fi",3.7700
+30,10,122882,Mad Max: Fury Road,2015,Action|Adventure|Sci-Fi|Thriller,47,3.764,"Action, Adventure, Sci-Fi",3.7640
+31,1,1215,Army of Darkness,1993,Action|Adventure|Comedy|Fantasy|Horror,51,3.951,"Comedy, Action, Adventure",3.9514
+31,2,119145,Kingsman: The Secret Service,2015,Action|Adventure|Comedy|Crime,36,3.881,"Comedy, Action, Adventure",3.8814
+31,3,8961,The Incredibles,2004,Action|Adventure|Animation|Children|Comedy,125,3.811,"Comedy, Action, Adventure",3.8114
+31,4,152081,Zootopia,2016,Action|Adventure|Animation|Children|Comedy,32,3.798,"Comedy, Action, Adventure",3.7984
+31,5,122904,Deadpool,2016,Action|Adventure|Comedy|Sci-Fi,54,3.782,"Comedy, Action, Adventure",3.7824
+31,6,108932,The Lego Movie,2014,Action|Adventure|Animation|Children|Comedy|Fantasy,31,3.781,"Comedy, Action, Adventure",3.7814
+31,7,3740,Big Trouble in Little China,1986,Action|Adventure|Comedy|Fantasy,28,3.764,"Comedy, Action, Adventure",3.7644
+31,8,6539,Pirates of the Caribbean: The Curse of the Black Pearl,2003,Action|Adventure|Comedy|Fantasy,149,3.761,"Comedy, Action, Adventure",3.7614
+31,9,1527,The Fifth Element,1997,Action|Adventure|Comedy|Sci-Fi,116,3.726,"Comedy, Action, Adventure",3.7264
+31,10,91542,Sherlock Holmes: A Game of Shadows,2011,Action|Adventure|Comedy|Crime|Mystery|Thriller,38,3.709,"Comedy, Action, Adventure",3.7094
+32,1,356,Forrest Gump,1994,Comedy|Drama|Romance|War,329,4.145,"Drama, Comedy, Romance",4.1450
+32,2,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy, Romance",4.1030
+32,3,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy, Romance",4.0820
+32,4,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+32,5,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy, Romance",4.0000
+32,6,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+32,7,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+32,8,914,My Fair Lady,1964,Comedy|Drama|Musical|Romance,35,3.923,"Drama, Comedy, Romance",3.9230
+32,9,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+32,10,5902,Adaptation,2002,Comedy|Drama|Romance,46,3.866,"Drama, Comedy, Romance",3.8660
+33,1,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy, Romance",4.1030
+33,2,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+33,3,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy, Romance",4.0000
+33,4,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+33,5,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+33,6,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+33,7,5902,Adaptation,2002,Comedy|Drama|Romance,46,3.866,"Drama, Comedy, Romance",3.8660
+33,8,88163,"Crazy, Stupid, Love.",2011,Comedy|Drama|Romance,31,3.866,"Drama, Comedy, Romance",3.8660
+33,9,909,The Apartment,1960,Comedy|Drama|Romance,27,3.838,"Drama, Comedy, Romance",3.8380
+33,10,2248,Say Anything...,1989,Comedy|Drama|Romance,39,3.837,"Drama, Comedy, Romance",3.8370
+34,1,1197,The Princess Bride,1987,Action|Adventure|Comedy|Fantasy|Romance,142,4.184,"Action, Adventure, Comedy",4.1840
+34,2,1215,Army of Darkness,1993,Action|Adventure|Comedy|Fantasy|Horror,51,3.951,"Action, Adventure, Comedy",3.9510
+34,3,119145,Kingsman: The Secret Service,2015,Action|Adventure|Comedy|Crime,36,3.881,"Action, Adventure, Comedy",3.8810
+34,4,8961,The Incredibles,2004,Action|Adventure|Animation|Children|Comedy,125,3.811,"Action, Adventure, Comedy",3.8110
+34,5,152081,Zootopia,2016,Action|Adventure|Animation|Children|Comedy,32,3.798,"Action, Adventure, Comedy",3.7980
+34,6,122904,Deadpool,2016,Action|Adventure|Comedy|Sci-Fi,54,3.782,"Action, Adventure, Comedy",3.7820
+34,7,108932,The Lego Movie,2014,Action|Adventure|Animation|Children|Comedy|Fantasy,31,3.781,"Action, Adventure, Comedy",3.7810
+34,8,3740,Big Trouble in Little China,1986,Action|Adventure|Comedy|Fantasy,28,3.764,"Action, Adventure, Comedy",3.7640
+34,9,91542,Sherlock Holmes: A Game of Shadows,2011,Action|Adventure|Comedy|Crime|Mystery|Thriller,38,3.709,"Action, Adventure, Comedy",3.7090
+34,10,2890,Three Kings,1999,Action|Adventure|Comedy|Drama|War,45,3.673,"Action, Adventure, Comedy",3.6730
+35,1,356,Forrest Gump,1994,Comedy|Drama|Romance|War,329,4.145,"Drama, Comedy, Romance",4.1450
+35,2,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy, Romance",4.1030
+35,3,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy, Romance",4.0820
+35,4,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+35,5,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy, Romance",4.0000
+35,6,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+35,7,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+35,8,914,My Fair Lady,1964,Comedy|Drama|Musical|Romance,35,3.923,"Drama, Comedy, Romance",3.9230
+35,9,58,"The Postman (Postino, Il)",1994,Comedy|Drama|Romance,37,3.915,"Drama, Comedy, Romance",3.9150
+35,10,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+36,1,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Drama, Crime, Thriller",4.2390
+36,2,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Crime, Thriller",4.1880
+36,3,296,Pulp Fiction,1994,Comedy|Crime|Drama|Thriller,307,4.175,"Drama, Crime, Thriller",4.1750
+36,4,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Crime, Thriller",4.0850
+36,5,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Drama, Crime, Thriller",4.0840
+36,6,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Crime, Thriller",4.0710
+36,7,111,Taxi Driver,1976,Crime|Drama|Thriller,104,4.053,"Drama, Crime, Thriller",4.0530
+36,8,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Drama, Crime, Thriller",4.0300
+36,9,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Drama, Crime, Thriller",4.0300
+36,10,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Drama, Crime, Thriller",3.9830
+37,1,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Thriller, Drama, Comedy",4.0840
+37,2,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Drama, Thriller, Comedy",4.0300
+37,3,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Thriller, Drama, Comedy",3.7740
+37,4,587,Ghost,1990,Comedy|Drama|Fantasy|Romance|Thriller,115,3.440,"Thriller, Drama, Comedy",3.4400
+37,5,45,To Die For,1995,Comedy|Drama|Thriller,32,3.358,"Thriller, Drama, Comedy",3.3580
+37,6,145,Bad Boys,1995,Action|Comedy|Crime|Drama|Thriller,51,3.287,"Thriller, Drama, Comedy",3.2870
+37,7,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Thriller, Drama",2.9673
+37,8,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Thriller",2.9316
+37,9,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Thriller, Drama",2.8595
+37,10,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Thriller",2.8497
+38,1,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Drama, Thriller, Comedy",4.0844
+38,2,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Drama, Thriller, Comedy",4.0304
+38,3,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Drama, Thriller, Comedy",3.7744
+38,4,587,Ghost,1990,Comedy|Drama|Fantasy|Romance|Thriller,115,3.440,"Drama, Thriller, Comedy",3.4403
+38,5,45,To Die For,1995,Comedy|Drama|Thriller,32,3.358,"Drama, Thriller, Comedy",3.3583
+38,6,145,Bad Boys,1995,Action|Comedy|Crime|Drama|Thriller,51,3.287,"Drama, Thriller, Comedy",3.2873
+38,7,2959,Fight Club,1999,Action|Crime|Drama|Thriller,218,4.239,"Drama, Thriller",3.2161
+38,8,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Thriller",3.1774
+38,9,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Thriller",3.0993
+38,10,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Thriller",3.0887
+39,1,7153,The Lord of the Rings: The Return of the King,2003,Action|Adventure|Drama|Fantasy,185,4.087,"Drama, Action, Adventure",4.0874
+39,2,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Action, Adventure",4.0714
+39,3,2019,Seven Samurai (Shichinin no samurai),1954,Action|Adventure|Drama,48,4.069,"Drama, Action, Adventure",4.0694
+39,4,1262,The Great Escape,1963,Action|Adventure|Drama|War,43,4.010,"Drama, Action, Adventure",4.0104
+39,5,3578,Gladiator,2000,Action|Adventure|Drama,170,3.914,"Drama, Action, Adventure",3.9144
+39,6,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Drama, Action, Adventure",3.8854
+39,7,7143,The Last Samurai,2003,Action|Adventure|Drama|War,62,3.847,"Drama, Action, Adventure",3.8474
+39,8,88125,Harry Potter and the Deathly Hallows: Part 2,2011,Action|Adventure|Drama|Fantasy|IMAX|Mystery,50,3.842,"Drama, Action, Adventure",3.8424
+39,9,7090,Hero (Ying xiong),2002,Action|Adventure|Drama,38,3.834,"Drama, Action, Adventure",3.8344
+39,10,55247,Into the Wild,2007,Action|Adventure|Drama,41,3.824,"Drama, Action, Adventure",3.8244
+40,1,356,Forrest Gump,1994,Comedy|Drama|Romance|War,329,4.145,"Drama, Comedy, Romance",4.1450
+40,2,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy, Romance",4.1030
+40,3,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy, Romance",4.0820
+40,4,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy, Romance",4.0700
+40,5,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy, Romance",4.0000
+40,6,6711,Lost in Translation,2003,Comedy|Drama|Romance,74,3.970,"Drama, Comedy, Romance",3.9700
+40,7,1244,Manhattan,1979,Comedy|Drama|Romance,33,3.966,"Drama, Comedy, Romance",3.9660
+40,8,914,My Fair Lady,1964,Comedy|Drama|Musical|Romance,35,3.923,"Drama, Comedy, Romance",3.9230
+40,9,58,"The Postman (Postino, Il)",1994,Comedy|Drama|Romance,37,3.915,"Drama, Comedy, Romance",3.9150
+40,10,916,Roman Holiday,1953,Comedy|Drama|Romance,26,3.903,"Drama, Comedy, Romance",3.9030
+41,1,2289,The Player,1992,Comedy|Crime|Drama,38,3.855,"Drama, Comedy, Crime",3.8550
+41,2,106782,The Wolf of Wall Street,2013,Comedy|Crime|Drama,54,3.852,"Drama, Comedy, Crime",3.8520
+41,3,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Drama, Comedy, Crime",3.7740
+41,4,5991,Chicago,2002,Comedy|Crime|Drama|Musical,49,3.687,"Drama, Comedy, Crime",3.6870
+41,5,2000,Lethal Weapon,1987,Action|Comedy|Crime|Drama,75,3.653,"Drama, Comedy, Crime",3.6530
+41,6,1271,Fried Green Tomatoes,1991,Comedy|Crime|Drama,30,3.500,"Drama, Comedy, Crime",3.5000
+41,7,1396,Sneakers,1992,Action|Comedy|Crime|Drama|Sci-Fi,46,3.483,"Drama, Comedy, Crime",3.4830
+41,8,4085,Beverly Hills Cop,1984,Action|Comedy|Crime|Drama,46,3.420,"Drama, Comedy, Crime",3.4200
+41,9,145,Bad Boys,1995,Action|Comedy|Crime|Drama|Thriller,51,3.287,"Drama, Comedy, Crime",3.2870
+41,10,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy",3.2824
+42,1,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Drama, Comedy, Thriller",4.0840
+42,2,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Drama, Comedy, Thriller",4.0300
+42,3,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Drama, Comedy, Thriller",3.7740
+42,4,587,Ghost,1990,Comedy|Drama|Fantasy|Romance|Thriller,115,3.440,"Drama, Comedy, Thriller",3.4400
+42,5,45,To Die For,1995,Comedy|Drama|Thriller,32,3.358,"Drama, Comedy, Thriller",3.3580
+42,6,145,Bad Boys,1995,Action|Comedy|Crime|Drama|Thriller,51,3.287,"Drama, Comedy, Thriller",3.2870
+42,7,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Drama, Comedy",3.1700
+42,8,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Drama, Comedy",3.1538
+42,9,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Drama, Comedy",3.1445
+42,10,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Drama, Comedy",3.0904
+43,1,134853,Inside Out,2015,Adventure|Animation|Children|Comedy|Drama|Fantasy,43,3.755,"Comedy, Drama, Children",3.7550
+43,2,1907,Mulan,1998,Adventure|Animation|Children|Comedy|Drama|Musical|Romance,45,3.555,"Comedy, Drama, Children",3.5550
+43,3,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Comedy, Drama",2.8758
+43,4,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Comedy, Drama",2.8625
+43,5,2324,Life Is Beautiful (La Vita è bella),1997,Comedy|Drama|Romance|War,88,4.082,"Comedy, Drama",2.8611
+43,6,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Comedy, Drama",2.8527
+43,7,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Comedy, Drama",2.8246
+43,8,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Comedy, Drama",2.8036
+43,9,778,Trainspotting,1996,Comedy|Crime|Drama,102,3.991,"Comedy, Drama",2.7973
+43,10,92259,Intouchables,2011,Comedy|Drama,37,3.979,"Comedy, Drama",2.7889
+44,1,1197,The Princess Bride,1987,Action|Adventure|Comedy|Fantasy|Romance,142,4.184,"Comedy, Action, Adventure",4.1840
+44,2,1215,Army of Darkness,1993,Action|Adventure|Comedy|Fantasy|Horror,51,3.951,"Comedy, Adventure, Action",3.9510
+44,3,119145,Kingsman: The Secret Service,2015,Action|Adventure|Comedy|Crime,36,3.881,"Comedy, Adventure, Action",3.8810
+44,4,8961,The Incredibles,2004,Action|Adventure|Animation|Children|Comedy,125,3.811,"Comedy, Adventure, Action",3.8110
+44,5,152081,Zootopia,2016,Action|Adventure|Animation|Children|Comedy,32,3.798,"Comedy, Adventure, Action",3.7980
+44,6,122904,Deadpool,2016,Action|Adventure|Comedy|Sci-Fi,54,3.782,"Comedy, Adventure, Action",3.7820
+44,7,108932,The Lego Movie,2014,Action|Adventure|Animation|Children|Comedy|Fantasy,31,3.781,"Comedy, Adventure, Action",3.7810
+44,8,3740,Big Trouble in Little China,1986,Action|Adventure|Comedy|Fantasy,28,3.764,"Comedy, Adventure, Action",3.7640
+44,9,6539,Pirates of the Caribbean: The Curse of the Black Pearl,2003,Action|Adventure|Comedy|Fantasy,149,3.761,"Comedy, Adventure, Action",3.7610
+44,10,1527,The Fifth Element,1997,Action|Adventure|Comedy|Sci-Fi,116,3.726,"Comedy, Adventure, Action",3.7260
+45,1,2000,Lethal Weapon,1987,Action|Comedy|Crime|Drama,75,3.653,"Comedy, Drama, Action",3.6526
+45,2,4085,Beverly Hills Cop,1984,Action|Comedy|Crime|Drama,46,3.420,"Comedy, Drama, Action",3.4197
+45,3,145,Bad Boys,1995,Action|Comedy|Crime|Drama|Thriller,51,3.287,"Comedy, Drama, Action",3.2867
+45,4,2001,Lethal Weapon 2,1989,Action|Comedy|Crime|Drama,47,3.237,"Comedy, Drama, Action",3.2367
+45,5,898,The Philadelphia Story,1940,Comedy|Drama|Romance,29,4.103,"Comedy, Drama",3.0465
+45,6,2002,Lethal Weapon 3,1992,Action|Comedy|Crime|Drama,46,3.036,"Comedy, Drama, Action",3.0357
+45,7,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Comedy, Drama",3.0324
+45,8,1235,Harold and Maude,1971,Comedy|Drama|Romance,26,4.070,"Comedy, Drama",3.0220
+45,9,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Comedy, Drama",2.9923
+45,10,1247,The Graduate,1967,Comedy|Drama|Romance,79,4.000,"Comedy, Drama",2.9700
+46,1,908,North by Northwest,1959,Action|Adventure|Mystery|Romance|Thriller,57,4.082,"Action, Thriller, Adventure",4.0824
+46,2,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Action, Thriller, Adventure",4.0714
+46,3,3703,The Road Warrior (Mad Max 2),1981,Action|Adventure|Sci-Fi|Thriller,40,3.930,"Action, Thriller, Adventure",3.9304
+46,4,49272,Casino Royale,2006,Action|Adventure|Thriller,81,3.896,"Action, Thriller, Adventure",3.8964
+46,5,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Thriller, Adventure",3.8854
+46,6,1356,Star Trek: First Contact,1996,Action|Adventure|Sci-Fi|Thriller,91,3.842,"Action, Thriller, Adventure",3.8424
+46,7,1610,The Hunt for Red October,1990,Action|Adventure|Thriller,90,3.835,"Action, Thriller, Adventure",3.8354
+46,8,2947,Goldfinger,1964,Action|Adventure|Thriller,53,3.786,"Action, Thriller, Adventure",3.7864
+46,9,122882,Mad Max: Fury Road,2015,Action|Adventure|Sci-Fi|Thriller,47,3.764,"Action, Thriller, Adventure",3.7644
+46,10,96079,Skyfall,2012,Action|Adventure|IMAX|Thriller,50,3.759,"Action, Thriller, Adventure",3.7594
+47,1,1912,Out of Sight,1998,Comedy|Crime|Drama|Romance|Thriller,32,3.774,"Drama, Crime, Romance",3.7740
+47,2,858,The Godfather,1972,Crime|Drama,192,4.250,"Drama, Crime",3.7557
+47,3,1221,The Godfather: Part II,1974,Crime|Drama,129,4.205,"Drama, Crime",3.7160
+47,4,1213,Goodfellas,1990,Crime|Drama,126,4.195,"Drama, Crime",3.7071
+47,5,58559,The Dark Knight,2008,Action|Crime|Drama|IMAX,149,4.192,"Drama, Crime",3.7045
+47,6,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Crime",3.7009
+47,7,296,Pulp Fiction,1994,Comedy|Crime|Drama|Thriller,307,4.175,"Drama, Crime",3.6894
+47,8,2329,American History X,1998,Crime|Drama,129,4.166,"Drama, Crime",3.6815
+47,9,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Crime",3.6099
+47,10,608,Fargo,1996,Comedy|Crime|Drama|Thriller,181,4.084,"Drama, Crime",3.6090
+48,1,541,Blade Runner,1982,Action|Sci-Fi|Thriller,124,4.056,"Action, Sci-Fi, Thriller",4.0560
+48,2,79132,Inception,2010,Action|Crime|Drama|IMAX|Mystery|Sci-Fi|Thriller,143,4.030,"Action, Sci-Fi, Thriller",4.0300
+48,3,3703,The Road Warrior (Mad Max 2),1981,Action|Adventure|Sci-Fi|Thriller,40,3.930,"Action, Sci-Fi, Thriller",3.9300
+48,4,60684,Watchmen,2009,Action|Drama|IMAX|Mystery|Sci-Fi|Thriller,43,3.897,"Action, Sci-Fi, Thriller",3.8970
+48,5,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Action, Sci-Fi, Thriller",3.8850
+48,6,1240,The Terminator,1984,Action|Sci-Fi|Thriller,131,3.869,"Action, Sci-Fi, Thriller",3.8690
+48,7,2288,The Thing,1982,Action|Horror|Sci-Fi|Thriller,45,3.855,"Action, Sci-Fi, Thriller",3.8550
+48,8,44191,V for Vendetta,2006,Action|IMAX|Sci-Fi|Thriller,100,3.850,"Action, Sci-Fi, Thriller",3.8500
+48,9,122882,Mad Max: Fury Road,2015,Action|Adventure|Sci-Fi|Thriller,47,3.764,"Action, Sci-Fi, Thriller",3.7640
+48,10,480,Jurassic Park,1993,Action|Adventure|Sci-Fi|Thriller,238,3.740,"Action, Sci-Fi, Thriller",3.7400
+49,1,60684,Watchmen,2009,Action|Drama|IMAX|Mystery|Sci-Fi|Thriller,43,3.897,"Drama, Sci-Fi, Action",3.8970
+49,2,48774,Children of Men,2006,Action|Adventure|Drama|Sci-Fi|Thriller,64,3.885,"Drama, Sci-Fi, Action",3.8850
+49,3,2529,Planet of the Apes,1968,Action|Drama|Sci-Fi,56,3.758,"Drama, Sci-Fi, Action",3.7580
+49,4,85414,Source Code,2011,Action|Drama|Mystery|Sci-Fi|Thriller,34,3.580,"Drama, Sci-Fi, Action",3.5800
+49,5,1396,Sneakers,1992,Action|Comedy|Crime|Drama|Sci-Fi,46,3.483,"Drama, Sci-Fi, Action",3.4830
+49,6,88744,Rise of the Planet of the Apes,2011,Action|Drama|Sci-Fi|Thriller,27,3.473,"Drama, Sci-Fi, Action",3.4730
+49,7,91500,The Hunger Games,2012,Action|Adventure|Drama|Sci-Fi|Thriller,54,3.446,"Drama, Sci-Fi, Action",3.4460
+49,8,292,Outbreak,1995,Action|Drama|Sci-Fi|Thriller,101,3.433,"Drama, Sci-Fi, Action",3.4330
+49,9,2985,RoboCop,1987,Action|Crime|Drama|Sci-Fi|Thriller,70,3.388,"Drama, Sci-Fi, Action",3.3880
+49,10,198,Strange Days,1995,Action|Crime|Drama|Mystery|Sci-Fi|Thriller,28,3.316,"Drama, Sci-Fi, Action",3.3160
+50,1,48516,The Departed,2006,Crime|Drama|Thriller,107,4.188,"Drama, Thriller, Crime",4.1880
+50,2,3275,The Boondock Saints,2000,Action|Crime|Drama|Thriller,43,4.085,"Drama, Thriller, Crime",4.0850
+50,3,6016,City of God (Cidade de Deus),2002,Action|Adventure|Crime|Drama|Thriller,75,4.071,"Drama, Thriller, Crime",4.0710
+50,4,57669,In Bruges,2008,Comedy|Crime|Drama|Thriller,41,4.030,"Drama, Thriller, Crime",4.0300
+50,5,293,Léon: The Professional (a.k.a. The Professional) (Léon),1994,Action|Crime|Drama|Thriller,133,3.983,"Drama, Thriller, Crime",3.9830
+50,6,4034,Traffic,2000,Crime|Drama|Thriller,70,3.850,"Drama, Thriller, Crime",3.8500
+50,7,2186,Strangers on a Train,1951,Crime|Drama|Film-Noir|Thriller,25,3.843,"Drama, Thriller, Crime",3.8430
+50,8,55765,American Gangster,2007,Crime|Drama|Thriller,37,3.820,"Drama, Thriller, Crime",3.8200
+50,9,67255,The Girl with the Dragon Tattoo (Män som hatar kvinnor),2009,Crime|Drama|Mystery|Thriller,25,3.815,"Drama, Thriller, Crime",3.8150
+50,10,4848,Mulholland Drive,2001,Crime|Drama|Film-Noir|Mystery|Thriller,51,3.787,"Drama, Thriller, Crime",3.7870

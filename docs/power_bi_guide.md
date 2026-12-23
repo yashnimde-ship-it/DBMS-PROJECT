@@ -74,7 +74,7 @@ all ratings (a plain average of movie averages would not). Format **Completion %
 | 5 | **Table** — Popular movies by year | `v_popular_by_year`: release_year, rank_in_year, title, num_ratings. Filter `rank_in_year` ≤ 3 |
 | 6 | **Slicer** — Release year | `v_popular_by_year[release_year]` (style: Between, or Dropdown) — filters visual 5 |
 | 7 | **Line chart** — Ratings per year | X-axis `v_monthly_activity[year]`, Y-axis `ratings` (Sum) |
-| 8 | **Column chart** — Star distribution | X-axis `v_rating_distribution[rating]`, Y-axis `ratings` |
+| 8 | **Column chart** — Star distribution | X-axis `v_rating_distribution[rating]`, Y-axis `ratings`; sort axis by rating, ascending |
 | 9 | **Table** — Recommendations | `recommendations_sample`: rec_rank, title, because_you_like, weighted_rating. Filter `rec_rank` ≤ 10 |
 | 10 | **Slicer** — User | `recommendations_sample[user_id]` (single select) — filters visual 9 |
 

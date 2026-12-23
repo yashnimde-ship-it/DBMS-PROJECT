@@ -7,12 +7,12 @@ Database `movie_db`, MySQL 8.0.16+ (InnoDB, `utf8mb4`). The full DDL is in
 
 | Table | Purpose | Rows in sample | Source |
 |---|---|---:|---|
-| `movies` | One row per film | @movies@ | MovieLens |
-| `genres` | The genre list | @genres@ | MovieLens |
-| `movie_genres` | Which genres each movie has (many-to-many) | @movie_genres@ | MovieLens |
-| `users` | Viewers | @users@ | ids from MovieLens, profile synthetic |
-| `ratings` | One rating per user per movie | @ratings@ | MovieLens |
-| `watch_history` | Every viewing, with progress and device | @watch_history@ | synthetic |
+| `movies` | One row per film | 9,737 | MovieLens |
+| `genres` | The genre list | 19 | MovieLens |
+| `movie_genres` | Which genres each movie has (many-to-many) | 22,040 | MovieLens |
+| `users` | Viewers | 610 | ids from MovieLens, profile synthetic |
+| `ratings` | One rating per user per movie | 100,832 | MovieLens |
+| `watch_history` | Every viewing, with progress and device | 107,305 | synthetic |
 | `rating_audit` | Old/new value of changed or deleted ratings | grows | triggers |
 | `app_settings` | Ranking rules as data | 3 | fixed |
 
